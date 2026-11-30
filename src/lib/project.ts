@@ -134,7 +134,7 @@ export function newGroupId(): string {
   return `g${Date.now().toString(36)}${Math.random().toString(36).slice(2, 6)}`;
 }
 
-/** Lowercase, hyphenated form of a label — used for tidy blob upload paths. */
+/** Lowercase, hyphenated form of a label — used for tidy upload paths. */
 export function slugify(value: string): string {
   return (
     value

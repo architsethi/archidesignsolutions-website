@@ -7,7 +7,6 @@ import { Suspense } from "react";
 import styles from "./page.module.css";
 import ScrollReveal from "@/components/ScrollReveal";
 import InteractiveGrid from "@/components/InteractiveGrid";
-import { localizeMedia } from "@/lib/media";
 import TypewriterAccent from "@/components/TypewriterAccent";
 
 import {
@@ -46,7 +45,7 @@ const fallbackProjects: Project[] = [
     "location": "Bicholi Hapsi, Indore",
     "year": "2018",
     "description": "A twin-tower residential development planned around a raised podium that lifts landscaped gardens and a swimming pool clear of the vehicular level. The scheme pairs 4BHK apartments of 2,198 sq ft with 5BHK duplexes of 4,170 sq ft, each opening to deep balconies on multiple sides. Parking is resolved across stilt and podium levels — the podium deck alone accommodating 42 cars — freeing the ground plane for landscape and approach.",
-    "image": "https://yxn3us72dwnk0m94.public.blob.vercel-storage.com/projects/bicholi-hapsi-high-rise/render-03-street-elevation.jpg",
+    "image": "/media/projects/bicholi-hapsi-high-rise/render-03-street-elevation.jpg",
     "featured": true,
     "status": "completed",
     "groups": [
@@ -54,25 +53,25 @@ const fallbackProjects: Project[] = [
         "id": "renders",
         "label": "Renders",
         "images": [
-          "https://yxn3us72dwnk0m94.public.blob.vercel-storage.com/projects/bicholi-hapsi-high-rise/render-01-aerial-view.jpg",
-          "https://yxn3us72dwnk0m94.public.blob.vercel-storage.com/projects/bicholi-hapsi-high-rise/render-02-tower-detail.jpg",
-          "https://yxn3us72dwnk0m94.public.blob.vercel-storage.com/projects/bicholi-hapsi-high-rise/render-03-street-elevation.jpg",
-          "https://yxn3us72dwnk0m94.public.blob.vercel-storage.com/projects/bicholi-hapsi-high-rise/render-04-twin-towers.jpg",
-          "https://yxn3us72dwnk0m94.public.blob.vercel-storage.com/projects/bicholi-hapsi-high-rise/render-05-central-block.jpg",
-          "https://yxn3us72dwnk0m94.public.blob.vercel-storage.com/projects/bicholi-hapsi-high-rise/render-06-entrance-gate.jpg"
+          "/media/projects/bicholi-hapsi-high-rise/render-01-aerial-view.jpg",
+          "/media/projects/bicholi-hapsi-high-rise/render-02-tower-detail.jpg",
+          "/media/projects/bicholi-hapsi-high-rise/render-03-street-elevation.jpg",
+          "/media/projects/bicholi-hapsi-high-rise/render-04-twin-towers.jpg",
+          "/media/projects/bicholi-hapsi-high-rise/render-05-central-block.jpg",
+          "/media/projects/bicholi-hapsi-high-rise/render-06-entrance-gate.jpg"
         ]
       },
       {
         "id": "drawings",
         "label": "Drawings",
         "images": [
-          "https://yxn3us72dwnk0m94.public.blob.vercel-storage.com/projects/bicholi-hapsi-high-rise/drawing-01-typical-floor-plan.jpg",
-          "https://yxn3us72dwnk0m94.public.blob.vercel-storage.com/projects/bicholi-hapsi-high-rise/drawing-02-podium-parking-plan.jpg",
-          "https://yxn3us72dwnk0m94.public.blob.vercel-storage.com/projects/bicholi-hapsi-high-rise/drawing-03-stilt-parking-plan.jpg",
-          "https://yxn3us72dwnk0m94.public.blob.vercel-storage.com/projects/bicholi-hapsi-high-rise/drawing-04-5bhk-lower-level-plan.jpg",
-          "https://yxn3us72dwnk0m94.public.blob.vercel-storage.com/projects/bicholi-hapsi-high-rise/drawing-05-5bhk-upper-level-plan.jpg",
-          "https://yxn3us72dwnk0m94.public.blob.vercel-storage.com/projects/bicholi-hapsi-high-rise/drawing-06-4bhk-unit-plan.jpg",
-          "https://yxn3us72dwnk0m94.public.blob.vercel-storage.com/projects/bicholi-hapsi-high-rise/drawing-07-3bhk-unit-plan.jpg"
+          "/media/projects/bicholi-hapsi-high-rise/drawing-01-typical-floor-plan.jpg",
+          "/media/projects/bicholi-hapsi-high-rise/drawing-02-podium-parking-plan.jpg",
+          "/media/projects/bicholi-hapsi-high-rise/drawing-03-stilt-parking-plan.jpg",
+          "/media/projects/bicholi-hapsi-high-rise/drawing-04-5bhk-lower-level-plan.jpg",
+          "/media/projects/bicholi-hapsi-high-rise/drawing-05-5bhk-upper-level-plan.jpg",
+          "/media/projects/bicholi-hapsi-high-rise/drawing-06-4bhk-unit-plan.jpg",
+          "/media/projects/bicholi-hapsi-high-rise/drawing-07-3bhk-unit-plan.jpg"
         ]
       }
     ]
@@ -88,7 +87,7 @@ const fallbackProjects: Project[] = [
     "location": "Hoshangabad Road, Bhopal",
     "year": "",
     "description": "Architectural design for Mirchandani Group's Shalimar Fortleza, a high-rise luxury residential development on a four-acre site in Bhopal. Tall residential blocks are arranged around a central landscaped plaza and clubhouse, approached through a formal gated entrance, with a classical vocabulary of colonnades, cornices and pitched-roof pavilions. Our scope ran from master plan and tower elevations through to the entrance gateway, carried from concept drawings into site execution.",
-    "image": "https://yxn3us72dwnk0m94.public.blob.vercel-storage.com/projects/shalimar-fortleza/render-01-aerial-view.jpg",
+    "image": "/media/projects/shalimar-fortleza/render-01-aerial-view.jpg",
     "featured": true,
     "status": "completed",
     "groups": [
@@ -96,31 +95,31 @@ const fallbackProjects: Project[] = [
         "id": "renders",
         "label": "Renders",
         "images": [
-          "https://yxn3us72dwnk0m94.public.blob.vercel-storage.com/projects/shalimar-fortleza/render-01-aerial-view.jpg",
-          "https://yxn3us72dwnk0m94.public.blob.vercel-storage.com/projects/shalimar-fortleza/render-02-entrance-gateway.jpg",
-          "https://yxn3us72dwnk0m94.public.blob.vercel-storage.com/projects/shalimar-fortleza/render-03-central-plaza.jpg",
-          "https://yxn3us72dwnk0m94.public.blob.vercel-storage.com/projects/shalimar-fortleza/render-04-tower-elevation.jpg",
-          "https://yxn3us72dwnk0m94.public.blob.vercel-storage.com/projects/shalimar-fortleza/render-05-entrance-tower.jpg",
-          "https://yxn3us72dwnk0m94.public.blob.vercel-storage.com/projects/shalimar-fortleza/render-06-tower-facade.jpg",
-          "https://yxn3us72dwnk0m94.public.blob.vercel-storage.com/projects/shalimar-fortleza/render-07-approach-view.jpg"
+          "/media/projects/shalimar-fortleza/render-01-aerial-view.jpg",
+          "/media/projects/shalimar-fortleza/render-02-entrance-gateway.jpg",
+          "/media/projects/shalimar-fortleza/render-03-central-plaza.jpg",
+          "/media/projects/shalimar-fortleza/render-04-tower-elevation.jpg",
+          "/media/projects/shalimar-fortleza/render-05-entrance-tower.jpg",
+          "/media/projects/shalimar-fortleza/render-06-tower-facade.jpg",
+          "/media/projects/shalimar-fortleza/render-07-approach-view.jpg"
         ]
       },
       {
         "id": "drawings",
         "label": "Drawings",
         "images": [
-          "https://yxn3us72dwnk0m94.public.blob.vercel-storage.com/projects/shalimar-fortleza/drawing-01-master-plan.jpg",
-          "https://yxn3us72dwnk0m94.public.blob.vercel-storage.com/projects/shalimar-fortleza/drawing-02-front-elevation.jpg",
-          "https://yxn3us72dwnk0m94.public.blob.vercel-storage.com/projects/shalimar-fortleza/drawing-03-entrance-gate-elevation.jpg"
+          "/media/projects/shalimar-fortleza/drawing-01-master-plan.jpg",
+          "/media/projects/shalimar-fortleza/drawing-02-front-elevation.jpg",
+          "/media/projects/shalimar-fortleza/drawing-03-entrance-gate-elevation.jpg"
         ]
       },
       {
         "id": "site-progress",
         "label": "Site Progress",
         "images": [
-          "https://yxn3us72dwnk0m94.public.blob.vercel-storage.com/projects/shalimar-fortleza/construction-01-tower-facade.jpg",
-          "https://yxn3us72dwnk0m94.public.blob.vercel-storage.com/projects/shalimar-fortleza/construction-02-structure.jpg",
-          "https://yxn3us72dwnk0m94.public.blob.vercel-storage.com/projects/shalimar-fortleza/construction-03-site-progress.jpg"
+          "/media/projects/shalimar-fortleza/construction-01-tower-facade.jpg",
+          "/media/projects/shalimar-fortleza/construction-02-structure.jpg",
+          "/media/projects/shalimar-fortleza/construction-03-site-progress.jpg"
         ]
       }
     ]
@@ -137,7 +136,7 @@ const fallbackProjects: Project[] = [
     "location": "Indore",
     "year": "2024",
     "description": "Landscape and entry design across three Leeds Developers townships in Indore — Garden City, Platinum and Park. The work covers gateway structures and boundary treatments, boulevard streetscapes with shaded seating decks, and the central garden and clubhouse forecourt, using layered palm planting, uplighting and hard-landscape terracing to give each development a distinct arrival identity. Our firm is credited as project consultants on the architectural drawing sets.",
-    "image": "https://yxn3us72dwnk0m94.public.blob.vercel-storage.com/projects/leeds-garden-city/render-01-garden-city-entrance-dusk.jpg",
+    "image": "/media/projects/leeds-garden-city/render-01-garden-city-entrance-dusk.jpg",
     "featured": true,
     "status": "construction",
     "groups": [
@@ -145,12 +144,12 @@ const fallbackProjects: Project[] = [
         "id": "renders",
         "label": "Renders",
         "images": [
-          "https://yxn3us72dwnk0m94.public.blob.vercel-storage.com/projects/leeds-garden-city/render-01-garden-city-entrance-dusk.jpg",
-          "https://yxn3us72dwnk0m94.public.blob.vercel-storage.com/projects/leeds-garden-city/render-02-garden-city-entrance.jpg",
-          "https://yxn3us72dwnk0m94.public.blob.vercel-storage.com/projects/leeds-garden-city/render-03-boulevard-streetscape.jpg",
-          "https://yxn3us72dwnk0m94.public.blob.vercel-storage.com/projects/leeds-garden-city/render-04-central-garden.jpg",
-          "https://yxn3us72dwnk0m94.public.blob.vercel-storage.com/projects/leeds-garden-city/render-05-clubhouse-forecourt.jpg",
-          "https://yxn3us72dwnk0m94.public.blob.vercel-storage.com/projects/leeds-garden-city/render-06-clubhouse-aerial.jpg"
+          "/media/projects/leeds-garden-city/render-01-garden-city-entrance-dusk.jpg",
+          "/media/projects/leeds-garden-city/render-02-garden-city-entrance.jpg",
+          "/media/projects/leeds-garden-city/render-03-boulevard-streetscape.jpg",
+          "/media/projects/leeds-garden-city/render-04-central-garden.jpg",
+          "/media/projects/leeds-garden-city/render-05-clubhouse-forecourt.jpg",
+          "/media/projects/leeds-garden-city/render-06-clubhouse-aerial.jpg"
         ]
       }
     ]
@@ -168,7 +167,7 @@ const fallbackProjects: Project[] = [
     "location": "Bhopal",
     "year": "2023",
     "description": "A plotted holiday-home and farm development set along a seasonal water stream outside Bhopal. The masterplan organises 42 plots, from 314 to 976 sq m, around a three-metre cycle track and pedestrian loop, with a restaurant, landscaped pockets and services planned into the first phase and further land held for a second. Individual A-frame villas sit lightly on the terrain, their steep roofs and exposed timber structure framing views out to the water and planting.",
-    "image": "https://yxn3us72dwnk0m94.public.blob.vercel-storage.com/projects/palm-springs/render-05-cluster-aerial.jpg",
+    "image": "/media/projects/palm-springs/render-05-cluster-aerial.jpg",
     "featured": true,
     "status": "concept",
     "groups": [
@@ -176,22 +175,22 @@ const fallbackProjects: Project[] = [
         "id": "masterplan",
         "label": "Masterplan",
         "images": [
-          "https://yxn3us72dwnk0m94.public.blob.vercel-storage.com/projects/palm-springs/drawing-01-masterplan.jpg"
+          "/media/projects/palm-springs/drawing-01-masterplan.jpg"
         ]
       },
       {
         "id": "renders",
         "label": "Renders",
         "images": [
-          "https://yxn3us72dwnk0m94.public.blob.vercel-storage.com/projects/palm-springs/render-01-waterfront-cycle-track.jpg",
-          "https://yxn3us72dwnk0m94.public.blob.vercel-storage.com/projects/palm-springs/render-02-cycle-track-aerial.jpg",
-          "https://yxn3us72dwnk0m94.public.blob.vercel-storage.com/projects/palm-springs/render-03-villa-garden-aerial.jpg",
-          "https://yxn3us72dwnk0m94.public.blob.vercel-storage.com/projects/palm-springs/render-04-pool-deck.jpg",
-          "https://yxn3us72dwnk0m94.public.blob.vercel-storage.com/projects/palm-springs/render-05-cluster-aerial.jpg",
-          "https://yxn3us72dwnk0m94.public.blob.vercel-storage.com/projects/palm-springs/render-06-villa-frontage.jpg",
-          "https://yxn3us72dwnk0m94.public.blob.vercel-storage.com/projects/palm-springs/render-07-villa-elevation.jpg",
-          "https://yxn3us72dwnk0m94.public.blob.vercel-storage.com/projects/palm-springs/render-08-street-view.jpg",
-          "https://yxn3us72dwnk0m94.public.blob.vercel-storage.com/projects/palm-springs/render-09-waterside-aerial.jpg"
+          "/media/projects/palm-springs/render-01-waterfront-cycle-track.jpg",
+          "/media/projects/palm-springs/render-02-cycle-track-aerial.jpg",
+          "/media/projects/palm-springs/render-03-villa-garden-aerial.jpg",
+          "/media/projects/palm-springs/render-04-pool-deck.jpg",
+          "/media/projects/palm-springs/render-05-cluster-aerial.jpg",
+          "/media/projects/palm-springs/render-06-villa-frontage.jpg",
+          "/media/projects/palm-springs/render-07-villa-elevation.jpg",
+          "/media/projects/palm-springs/render-08-street-view.jpg",
+          "/media/projects/palm-springs/render-09-waterside-aerial.jpg"
         ]
       }
     ]
@@ -207,7 +206,7 @@ const fallbackProjects: Project[] = [
     "location": "Indore",
     "year": "2024",
     "description": "A living room interior for a private residence, organised around a fluted timber feature wall and a layered ceiling that carries concealed lighting across the plan. Panelled walls, a muted grey upholstery palette and a mirrored dining edge extend the sense of space while keeping the room warm and unmistakably residential.",
-    "image": "https://yxn3us72dwnk0m94.public.blob.vercel-storage.com/projects/shobha-jain-residence/living-room-01.jpg",
+    "image": "/media/projects/shobha-jain-residence/living-room-01.jpg",
     "featured": false,
     "status": "completed",
     "groups": [
@@ -215,10 +214,10 @@ const fallbackProjects: Project[] = [
         "id": "living-room",
         "label": "Living Room",
         "images": [
-          "https://yxn3us72dwnk0m94.public.blob.vercel-storage.com/projects/shobha-jain-residence/living-room-01.jpg",
-          "https://yxn3us72dwnk0m94.public.blob.vercel-storage.com/projects/shobha-jain-residence/living-room-02.jpg",
-          "https://yxn3us72dwnk0m94.public.blob.vercel-storage.com/projects/shobha-jain-residence/living-room-03.jpg",
-          "https://yxn3us72dwnk0m94.public.blob.vercel-storage.com/projects/shobha-jain-residence/living-room-04.jpg"
+          "/media/projects/shobha-jain-residence/living-room-01.jpg",
+          "/media/projects/shobha-jain-residence/living-room-02.jpg",
+          "/media/projects/shobha-jain-residence/living-room-03.jpg",
+          "/media/projects/shobha-jain-residence/living-room-04.jpg"
         ]
       }
     ]
@@ -234,7 +233,7 @@ const fallbackProjects: Project[] = [
     "location": "Indore",
     "year": "",
     "description": "Concept design for the living room of a private residence in Indore. The scheme works with generous ceiling height and full-height glazing, using a sculptural linear light, fluted screens and a soft neutral palette of plaster, oak and stone to hold the volume together. Currently under construction — completed photography to follow.",
-    "image": "https://yxn3us72dwnk0m94.public.blob.vercel-storage.com/projects/bhatnagar-residence/concept-01-living-room.jpg",
+    "image": "/media/projects/bhatnagar-residence/concept-01-living-room.jpg",
     "featured": false,
     "status": "construction",
     "groups": [
@@ -242,11 +241,11 @@ const fallbackProjects: Project[] = [
         "id": "concept",
         "label": "Concept",
         "images": [
-          "https://yxn3us72dwnk0m94.public.blob.vercel-storage.com/projects/bhatnagar-residence/concept-01-living-room.jpg",
-          "https://yxn3us72dwnk0m94.public.blob.vercel-storage.com/projects/bhatnagar-residence/concept-02-living-room.jpg",
-          "https://yxn3us72dwnk0m94.public.blob.vercel-storage.com/projects/bhatnagar-residence/concept-03-living-room.jpg",
-          "https://yxn3us72dwnk0m94.public.blob.vercel-storage.com/projects/bhatnagar-residence/concept-04-living-room.jpg",
-          "https://yxn3us72dwnk0m94.public.blob.vercel-storage.com/projects/bhatnagar-residence/concept-05-living-room.jpg"
+          "/media/projects/bhatnagar-residence/concept-01-living-room.jpg",
+          "/media/projects/bhatnagar-residence/concept-02-living-room.jpg",
+          "/media/projects/bhatnagar-residence/concept-03-living-room.jpg",
+          "/media/projects/bhatnagar-residence/concept-04-living-room.jpg",
+          "/media/projects/bhatnagar-residence/concept-05-living-room.jpg"
         ]
       }
     ]
@@ -262,7 +261,7 @@ const fallbackProjects: Project[] = [
     "location": "Emaar Indore Greens, Indore",
     "year": "",
     "description": "A living room interior within a residence at Emaar Indore Greens. Double-height ceilings are articulated with exposed timber beams, set against a teal panelled accent wall in glass and metal that screens the stair beyond. A bespoke mandir, brass detailing and a restrained grey seating palette balance the scale of the volume against the intimacy the family wanted.",
-    "image": "https://yxn3us72dwnk0m94.public.blob.vercel-storage.com/projects/rathi-residence/living-room-01.jpg",
+    "image": "/media/projects/rathi-residence/living-room-01.jpg",
     "featured": false,
     "status": "completed",
     "groups": [
@@ -270,11 +269,11 @@ const fallbackProjects: Project[] = [
         "id": "living-room",
         "label": "Living Room",
         "images": [
-          "https://yxn3us72dwnk0m94.public.blob.vercel-storage.com/projects/rathi-residence/living-room-01.jpg",
-          "https://yxn3us72dwnk0m94.public.blob.vercel-storage.com/projects/rathi-residence/living-room-02.jpg",
-          "https://yxn3us72dwnk0m94.public.blob.vercel-storage.com/projects/rathi-residence/living-room-03.jpg",
-          "https://yxn3us72dwnk0m94.public.blob.vercel-storage.com/projects/rathi-residence/living-room-04.jpg",
-          "https://yxn3us72dwnk0m94.public.blob.vercel-storage.com/projects/rathi-residence/living-room-05.jpg"
+          "/media/projects/rathi-residence/living-room-01.jpg",
+          "/media/projects/rathi-residence/living-room-02.jpg",
+          "/media/projects/rathi-residence/living-room-03.jpg",
+          "/media/projects/rathi-residence/living-room-04.jpg",
+          "/media/projects/rathi-residence/living-room-05.jpg"
         ]
       }
     ]
@@ -290,7 +289,7 @@ const fallbackProjects: Project[] = [
     "location": "Indore",
     "year": "2026",
     "description": "The arrival volume of a newly completed private residence, planned as a triple-height void that the stair switchbacks around. A custom cascade of hand-blown glass pendants drops the full height on blackened rods, each bell hung at a different length so the composition re-reads itself from every landing, while sand-toned hexagonal cladding inlaid with bronze medallions climbs the wall behind and is grazed by wall-washers. Slim black balusters and a solid teak handrail trace the flights without competing with the drop, and at ground level the stair opens onto a quiet seating lounge.",
-    "image": "https://yxn3us72dwnk0m94.public.blob.vercel-storage.com/projects/praveen-mourya-interior/staircase-lobby-01.jpg",
+    "image": "/media/projects/praveen-mourya-interior/staircase-lobby-01.jpg",
     "featured": false,
     "status": "completed",
     "groups": [
@@ -298,13 +297,13 @@ const fallbackProjects: Project[] = [
         "id": "staircase-lobby",
         "label": "Staircase Lobby",
         "images": [
-          "https://yxn3us72dwnk0m94.public.blob.vercel-storage.com/projects/praveen-mourya-interior/staircase-lobby-01.jpg",
-          "https://yxn3us72dwnk0m94.public.blob.vercel-storage.com/projects/praveen-mourya-interior/staircase-lobby-02.jpg",
-          "https://yxn3us72dwnk0m94.public.blob.vercel-storage.com/projects/praveen-mourya-interior/staircase-lobby-03.jpg",
-          "https://yxn3us72dwnk0m94.public.blob.vercel-storage.com/projects/praveen-mourya-interior/staircase-lobby-04.jpg",
-          "https://yxn3us72dwnk0m94.public.blob.vercel-storage.com/projects/praveen-mourya-interior/staircase-lobby-05.jpg",
-          "https://yxn3us72dwnk0m94.public.blob.vercel-storage.com/projects/praveen-mourya-interior/staircase-lobby-06.jpg",
-          "https://yxn3us72dwnk0m94.public.blob.vercel-storage.com/projects/praveen-mourya-interior/staircase-lobby-07.jpg"
+          "/media/projects/praveen-mourya-interior/staircase-lobby-01.jpg",
+          "/media/projects/praveen-mourya-interior/staircase-lobby-02.jpg",
+          "/media/projects/praveen-mourya-interior/staircase-lobby-03.jpg",
+          "/media/projects/praveen-mourya-interior/staircase-lobby-04.jpg",
+          "/media/projects/praveen-mourya-interior/staircase-lobby-05.jpg",
+          "/media/projects/praveen-mourya-interior/staircase-lobby-06.jpg",
+          "/media/projects/praveen-mourya-interior/staircase-lobby-07.jpg"
         ]
       }
     ]
@@ -480,7 +479,7 @@ function ProjectsContent() {
     const decoded = filterParam ? decodeURIComponent(filterParam) : "";
     return defaultCategories.includes(decoded) ? decoded : "All";
   });
-  const [projects, setProjects] = useState<Project[]>(() => localizeMedia(fallbackProjects));
+  const [projects, setProjects] = useState<Project[]>(fallbackProjects);
   const [selectedProject, setSelectedProject] = useState<Project | null>(null);
 
   const categories = (() => {

@@ -5,27 +5,26 @@ import Image from "next/image";
 import styles from "./page.module.css";
 import ScrollReveal from "@/components/ScrollReveal";
 import InteractiveGrid from "@/components/InteractiveGrid";
-import { localizeMedia } from "@/lib/media";
 import TypewriterAccent from "@/components/TypewriterAccent";
 
 /* Combined set: the home-page hero gallery + the real-project discipline images.
    Ordered to alternate exterior / interior / aerial so no two similar subjects sit
    adjacent as the strip scrolls. The Bicholi Hapsi high-rise appears in both source
    sets (same render) — kept once, from the discipline set. */
-const stripImages = localizeMedia([
-  { src: "https://yxn3us72dwnk0m94.public.blob.vercel-storage.com/gallery/1779632750197-Row-Housing-Bhopal_ArchiDesignSolutions.png", alt: "Row housing, Bhopal" },
-  { src: "https://yxn3us72dwnk0m94.public.blob.vercel-storage.com/disciplines/02-interior-design.jpg", alt: "Residential interior, Emaar Continental" },
-  { src: "https://yxn3us72dwnk0m94.public.blob.vercel-storage.com/gallery/1779632714569-Oracle-Complex-Indore-mIxed-Use-Architecture_archidesignsolutions.png", alt: "Commercial complex, Oracle One, Indore" },
-  { src: "https://yxn3us72dwnk0m94.public.blob.vercel-storage.com/disciplines/03-landscape-design.jpg", alt: "Landscape design, LEEDS Garden City" },
-  { src: "https://yxn3us72dwnk0m94.public.blob.vercel-storage.com/gallery/1779641733517-ChatGPT-Image-May-24%2C-2026%2C-10_24_22-PM.png", alt: "Commercial interior, Dr. Suryawanshi's Clinic, Indore" },
-  { src: "https://yxn3us72dwnk0m94.public.blob.vercel-storage.com/disciplines/01-architectural-design.jpg", alt: "Residential high-rise, Bicholi Hapsi, Indore" },
-  { src: "https://yxn3us72dwnk0m94.public.blob.vercel-storage.com/gallery/1779641651979-Palm-Springs_ArchiDesgnSolutions.png", alt: "Holiday homes, Palm Springs, Bhopal" },
-  { src: "https://yxn3us72dwnk0m94.public.blob.vercel-storage.com/gallery/1779642416357-Residential-Interior-Design_Surat_archiDesignSolutions.png", alt: "Residential interior design, Surat, Gujarat" },
-  { src: "https://yxn3us72dwnk0m94.public.blob.vercel-storage.com/gallery/1779642707800-Shalimar-Fortleza-.png", alt: "Residential high-rise, Shalimar Fortleza, Bhopal" },
-  { src: "https://yxn3us72dwnk0m94.public.blob.vercel-storage.com/disciplines/05-town-planning.jpg", alt: "Holiday homes masterplan, Palm Springs, Bhopal" },
-  { src: "https://yxn3us72dwnk0m94.public.blob.vercel-storage.com/disciplines/07-architectural-branding.jpg", alt: "Architectural branding, Palm Springs brochure" },
-  { src: "https://yxn3us72dwnk0m94.public.blob.vercel-storage.com/gallery/1779642195913-Urban-Design_Palm-Springs-Indore.png", alt: "Urban design, Palm Springs, Bhopal" },
-]);
+const stripImages = [
+  { src: "/media/gallery/1779632750197-Row-Housing-Bhopal_ArchiDesignSolutions.png", alt: "Row housing, Bhopal" },
+  { src: "/media/disciplines/02-interior-design.jpg", alt: "Residential interior, Emaar Continental" },
+  { src: "/media/gallery/1779632714569-Oracle-Complex-Indore-mIxed-Use-Architecture_archidesignsolutions.png", alt: "Commercial complex, Oracle One, Indore" },
+  { src: "/media/disciplines/03-landscape-design.jpg", alt: "Landscape design, LEEDS Garden City" },
+  { src: "/media/gallery/1779641733517-ChatGPT-Image-May-24%2C-2026%2C-10_24_22-PM.png", alt: "Commercial interior, Dr. Suryawanshi's Clinic, Indore" },
+  { src: "/media/disciplines/01-architectural-design.jpg", alt: "Residential high-rise, Bicholi Hapsi, Indore" },
+  { src: "/media/gallery/1779641651979-Palm-Springs_ArchiDesgnSolutions.png", alt: "Holiday homes, Palm Springs, Bhopal" },
+  { src: "/media/gallery/1779642416357-Residential-Interior-Design_Surat_archiDesignSolutions.png", alt: "Residential interior design, Surat, Gujarat" },
+  { src: "/media/gallery/1779642707800-Shalimar-Fortleza-.png", alt: "Residential high-rise, Shalimar Fortleza, Bhopal" },
+  { src: "/media/disciplines/05-town-planning.jpg", alt: "Holiday homes masterplan, Palm Springs, Bhopal" },
+  { src: "/media/disciplines/07-architectural-branding.jpg", alt: "Architectural branding, Palm Springs brochure" },
+  { src: "/media/gallery/1779642195913-Urban-Design_Palm-Springs-Indore.png", alt: "Urban design, Palm Springs, Bhopal" },
+];
 
 interface TeamMember {
   name: string;
@@ -118,7 +117,7 @@ const pillars = [
   ];
 
   const [activePillar, setActivePillar] = useState("function");
-  const [team, setTeam] = useState<TeamMember[]>(() => localizeMedia(fallbackTeam));
+  const [team, setTeam] = useState<TeamMember[]>(fallbackTeam);
   const [ventures, setVentures] = useState(defaultVentures);
 
   useEffect(() => {
