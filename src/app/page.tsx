@@ -307,7 +307,6 @@ export default function HomePage() {
     if (d > n / 2) d -= n;
     if (d < -n / 2) d += n;
     const absDist = Math.abs(d);
-    const isMobile = typeof window !== 'undefined' && window.innerWidth < 768;
 
     if (absDist > 2) {
       return {
@@ -318,14 +317,17 @@ export default function HomePage() {
       };
     }
 
-    const offsetX = d * (isMobile ? 140 : 280);
+    // Card spacing comes from the --fan-step CSS variable (280px, 140px on
+    // phones; see page.module.css) rather than window.innerWidth, so the server
+    // and the browser render the same markup and phones get the right spacing
+    // on first paint.
     const scale = 1 - absDist * 0.12;
     const rotateY = d * -12;
     const opacity = 1 - absDist * 0.25;
 
     return {
       opacity,
-      transform: `translateX(${offsetX}px) scale(${scale}) rotateY(${rotateY}deg)`,
+      transform: `translateX(calc(${d} * var(--fan-step))) scale(${scale}) rotateY(${rotateY}deg)`,
       zIndex: 10 - absDist,
       pointerEvents: 'auto' as const,
     };

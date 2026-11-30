@@ -133,6 +133,7 @@
 
 /* ── Fan-Stack Carousel ── */
 .fanStack {
+  --fan-step: 280px; /* horizontal distance between neighbouring fan cards */
   position: relative;
   z-index: 2;
   width: 100%;
@@ -893,5 +894,12 @@
   .heroCta {
     font-size: 12px;
     padding: var(--space-3) var(--space-5);
+  }
+}
+
+/* Fan carousel: tighter card spacing on phones (matches the old JS breakpoint). */
+@media (max-width: 767px) {
+  .fanStack {
+    --fan-step: 140px;
   }
 }
