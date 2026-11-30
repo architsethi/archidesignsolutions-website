@@ -3,6 +3,7 @@
 import { useEffect, useState } from "react";
 import { useAdmin } from "./layout";
 import styles from "./admin.module.css";
+import { ADMIN_BASE } from "@/lib/adminPath";
 
 export default function AdminDashboard() {
   const { password } = useAdmin();
@@ -51,9 +52,9 @@ export default function AdminDashboard() {
       <div className={styles.card}>
         <h2 className={styles.cardTitle}>Quick Actions</h2>
         <div className={styles.btnRow}>
-          <a href="/admin/blog?new=1" className={styles.btnPrimary}>+ New Blog Post</a>
-          <a href="/admin/projects?new=1" className={styles.btnSecondary}>+ New Project</a>
-          <a href="/admin/gallery" className={styles.btnSecondary}>Manage Gallery</a>
+          <a href={`${ADMIN_BASE}/blog?new=1`} className={styles.btnPrimary}>+ New Blog Post</a>
+          <a href={`${ADMIN_BASE}/projects?new=1`} className={styles.btnSecondary}>+ New Project</a>
+          <a href={`${ADMIN_BASE}/gallery`} className={styles.btnSecondary}>Manage Gallery</a>
         </div>
       </div>
     </>

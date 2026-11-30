@@ -1,5 +1,6 @@
 import { NextRequest, NextResponse } from "next/server";
 import { writeRepoFile, ContentStoreError } from "@/lib/github";
+import { isAdminRequest } from "@/lib/adminAuth";
 
 /**
  * Admin image upload. The file is committed to public/media/<folder>/ in the
@@ -12,8 +13,7 @@ import { writeRepoFile, ContentStoreError } from "@/lib/github";
  * triggers the deployment that ships both.
  */
 export async function POST(req: NextRequest) {
-  const password = req.headers.get("x-admin-password");
-  if (password !== process.env.ADMIN_PASSWORD) {
+  if (!isAdminRequest(req)) {
     return NextResponse.json({ error: "Unauthorized" }, { status: 401 });
   }
 

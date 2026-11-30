@@ -1,12 +1,11 @@
 import { NextRequest, NextResponse } from "next/server";
 import { getSiteData, getSiteDataForPages, updateSiteData, type SiteData } from "@/lib/data";
 import { ContentStoreError } from "@/lib/github";
+import { isAdminRequest } from "@/lib/adminAuth";
 
 export const dynamic = "force-dynamic";
 
-function isAuthed(req: NextRequest) {
-  return req.headers.get("x-admin-password") === process.env.ADMIN_PASSWORD;
-}
+const isAuthed = isAdminRequest;
 
 // The same URL answers differently for the admin panel and for visitors, so it
 // must never be cached by a shared cache.

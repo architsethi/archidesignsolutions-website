@@ -14,3 +14,5 @@ This version has breaking changes — APIs, conventions, and file structure may 
 - Never commit visitor enquiries or other personal data into `content/`.
 - Do not change the home page (`src/app/page.tsx`) without the owner's permission.
   The desktop layout is frozen; mobile changes must not break it.
+- The admin section's address is in `src/lib/adminPath.ts`, not `/admin`. Never reference
+  it from public pages or components, `robots.ts` or the sitemap: that would publish it.

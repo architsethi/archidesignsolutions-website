@@ -1,6 +1,20 @@
 import type { NextConfig } from "next";
 
 const nextConfig: NextConfig = {
+  // Keep the admin section out of search results. The address itself is in
+  // src/lib/adminPath.ts; it must not be listed in robots.txt, which is public.
+  async headers() {
+    return [
+      {
+        source: "/desk-s5g7c2g9n/:path*",
+        headers: [{ key: "X-Robots-Tag", value: "noindex, nofollow" }],
+      },
+      {
+        source: "/desk-s5g7c2g9n",
+        headers: [{ key: "X-Robots-Tag", value: "noindex, nofollow" }],
+      },
+    ];
+  },
   images: {
     remotePatterns: [
       {

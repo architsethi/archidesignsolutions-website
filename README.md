@@ -21,7 +21,9 @@ while visitors browse.
 | Data layer | `src/lib/data.ts` |
 | GitHub commit helper | `src/lib/github.ts` |
 
-**Admin panel (`/admin`).** Saving commits `content/site-data.json` to `master`
+**Admin panel.** Its address is not `/admin`; it is the value of `ADMIN_BASE` in
+`src/lib/adminPath.ts` (that file explains how to change it). It must never appear in
+`robots.txt`, the sitemap, or any file a public page imports. Saving commits `content/site-data.json` to `master`
 through the GitHub API, and Vercel redeploys. The panel reads the latest commit, so
 an editor sees a save at once; the public site follows in one to two minutes.
 

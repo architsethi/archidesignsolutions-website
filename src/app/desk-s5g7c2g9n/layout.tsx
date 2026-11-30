@@ -5,6 +5,7 @@ import Link from "next/link";
 import Image from "next/image";
 import { usePathname } from "next/navigation";
 import styles from "./admin.module.css";
+import { ADMIN_BASE } from "@/lib/adminPath";
 
 /* ═══ Auth Context ═══ */
 const AuthContext = createContext<{
@@ -19,13 +20,13 @@ export function useAdmin() {
 }
 
 const navItems = [
-  { href: "/admin", label: "Overview", icon: "◆" },
-  { href: "/admin/projects", label: "Projects", icon: "▦" },
-  { href: "/admin/blog", label: "Blog", icon: "✎" },
-  { href: "/admin/contact", label: "Business Info", icon: "✉" },
-  { href: "/admin/gallery", label: "Gallery", icon: "◫" },
-  { href: "/admin/team", label: "Team", icon: "◉" },
-  { href: "/admin/testimonials", label: "Testimonials", icon: "❝" },
+  { href: `${ADMIN_BASE}`, label: "Overview", icon: "◆" },
+  { href: `${ADMIN_BASE}/projects`, label: "Projects", icon: "▦" },
+  { href: `${ADMIN_BASE}/blog`, label: "Blog", icon: "✎" },
+  { href: `${ADMIN_BASE}/contact`, label: "Business Info", icon: "✉" },
+  { href: `${ADMIN_BASE}/gallery`, label: "Gallery", icon: "◫" },
+  { href: `${ADMIN_BASE}/team`, label: "Team", icon: "◉" },
+  { href: `${ADMIN_BASE}/testimonials`, label: "Testimonials", icon: "❝" },
 ];
 
 export default function AdminLayout({ children }: { children: React.ReactNode }) {
