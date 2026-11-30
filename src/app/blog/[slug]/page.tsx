@@ -10,14 +10,9 @@ import styles from "./page.module.css";
 
 const SITE = "https://archidesignsolutions.com";
 
-// Rendered on the server for SEO, then cached. Re-reads the blob at most once a
-// minute, which matches the CDN's own propagation floor and keeps blob
-// operations to roughly one per minute rather than one per visitor.
-export const revalidate = 60;
-
-// Prerender the posts that exist at build time. `dynamicParams` defaults to
-// true, so a post published later through the admin panel still renders on
-// demand without waiting for a redeploy.
+// Rendered at build time from the content file compiled into the deployment.
+// A post published through the admin panel appears with the redeploy that the
+// save triggers.
 export async function generateStaticParams() {
   try {
     const data = await getSiteDataForPages();

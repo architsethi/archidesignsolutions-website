@@ -1,8 +1,9 @@
-import { put, list, del } from "@vercel/blob";
-import { unstable_cache, revalidateTag } from "next/cache";
+import bundledContent from "../../content/site-data.json";
 import { localizeMedia } from "./media";
+import { readRepoText, writeRepoFile, ContentStoreError } from "./github";
 
-const DATA_KEY = "site-data.json";
+/** Where the site content lives in the repo. See ./github for why. */
+const DATA_PATH = "content/site-data.json";
 
 /* ═══ Default site data (used on first load / seed) ═══ */
 export interface GalleryImage {
@@ -483,47 +484,12 @@ export const defaultSiteData: SiteData = {
   contactSubmissions: [],
 };
 
-/* ═══ CRUD operations ═══ */
+/* ═══ Storage ═══ */
 
-const getToken = () => process.env.BLOB_READ_WRITE_TOKEN || "";
+type StoredData = Partial<SiteData> & { contact?: ContactInfo };
 
-/**
- * Resolve the data blob through `list()` rather than constructing its public URL
- * from the token. The constructed URL is served from the CDN edge and was
- * observed returning a stale copy minutes after an overwrite, which would make
- * admin edits look like they had not saved. `list()` costs one blob operation
- * per read but always resolves to fresh content — correctness over cost here.
- */
-async function fetchSiteDataJson(token: string): Promise<unknown | null> {
-  const { blobs } = await list({ prefix: DATA_KEY, token });
-  if (blobs.length === 0) return null;
-  const res = await fetch(blobs[0].url, { cache: "no-store" });
-  // A blocked store answers 403 "Your store is blocked" as plain text.
-  if (!res.ok) throw new Error(`site-data fetch failed: ${res.status}`);
-  return await res.json();
-}
-
-/**
- * Read the stored site data, throwing if the store cannot be reached.
- *
- * Every write path merges its partial update into whatever it reads first. If a
- * failed read quietly returned `defaultSiteData`, the very next save would
- * overwrite the live site — real projects, gallery, team, blogs, testimonials
- * and the contact inbox — with hardcoded placeholder content. So writers must
- * use this and refuse to save when it throws.
- *
- * A `null` result is different from a failure: it means the store is reachable
- * and genuinely empty, so seeding from defaults is safe.
- */
-export async function getSiteDataForUpdate(): Promise<SiteData> {
-  const token = getToken();
-  if (!token) throw new Error("BLOB_READ_WRITE_TOKEN is not configured");
-
-  const raw = await fetchSiteDataJson(token);
-  if (raw === null) return defaultSiteData;
-
-  const data = raw as Partial<SiteData> & { contact?: ContactInfo };
-  // Merge with defaults so fields newly added in code are available
+/** Merge with defaults so fields newly added in code are always present. */
+function withDefaults(data: StoredData): SiteData {
   return {
     ...defaultSiteData,
     ...data,
@@ -536,99 +502,66 @@ export async function getSiteDataForUpdate(): Promise<SiteData> {
 }
 
 /**
- * Read for rendering. Falls back to defaults so a blob outage degrades to
- * placeholder content rather than a broken page. Never use this to build a
- * value that will be written back — use `getSiteDataForUpdate` for that.
- */
-export async function getSiteData(): Promise<SiteData> {
-  try {
-    return await getSiteDataForUpdate();
-  } catch (err) {
-    console.error("getSiteData error:", err);
-    return defaultSiteData;
-  }
-}
-
-/**
  * Read for everything public: server-rendered pages and the open GET on
  * /api/admin/data that the Footer, home, about, contact and projects pages
  * fetch from the browser.
  *
- * Why this exists: every uncached read costs a `list()`, which Vercel Blob
- * bills as an *advanced* operation, and the Hobby plan allows 2,000 a month
- * before the store is blocked for 30 days. When public pages read through
- * `getSiteData`, each page view cost two or more of them, so roughly 1,000
- * visits a month took the whole site down (it happened in October 2026).
- *
- * So public reads share one cached copy. It is refreshed on demand —
- * `saveSiteData` expires the "site-data" tag on every write, so admin edits
- * still appear immediately — and otherwise at most once a day as a safety net.
- * Steady-state cost: about 30 list() calls a month plus one per save.
- *
- * A failed read throws inside the cached function, and thrown results are
- * not cached, so a blob outage is not pinned in place for a day; the wrapper
- * then falls back to defaults for that one render.
+ * The content file is compiled into the deployment, so this touches no
+ * external service at all. An admin save commits a new version of the file and
+ * Vercel redeploys, which is how edits reach visitors (about a minute or two).
  */
-const SITE_DATA_TAG = "site-data";
-
-const readSiteDataCached = unstable_cache(
-  async () => getSiteDataForUpdate(),
-  ["site-data-v2"],
-  { revalidate: 86400, tags: [SITE_DATA_TAG] }
-);
-
 export async function getSiteDataForPages(): Promise<SiteData> {
-  // Public output points mirrored images at /media (see lib/media.ts), so page
-  // views never touch Blob for imagery. Admin reads keep the raw Blob URLs.
+  return localizeMedia(withDefaults(bundledContent as unknown as StoredData));
+}
+
+/**
+ * Latest committed content, straight from the repo, with the sha needed to
+ * write it back. Throws if the repo cannot be read: every save merges into
+ * what is read here, so a failed read must abort the save rather than merge
+ * into stale or placeholder content and overwrite the real site.
+ */
+async function readLatest(): Promise<{ data: SiteData; sha: string | null }> {
+  const file = await readRepoText(DATA_PATH);
+  if (!file) throw new ContentStoreError(`${DATA_PATH} was not found in the repo`, 502);
+  return { data: withDefaults(JSON.parse(file.text) as StoredData), sha: file.sha };
+}
+
+/**
+ * Read for the admin panel: the latest commit, so an editor sees their own
+ * save immediately even though the public site is still redeploying. Falls
+ * back to the deployed copy if GitHub cannot be reached.
+ */
+export async function getSiteData(): Promise<SiteData> {
   try {
-    return localizeMedia(await readSiteDataCached());
+    return (await readLatest()).data;
   } catch (err) {
-    console.error("getSiteDataForPages error:", err);
-    return localizeMedia(defaultSiteData);
+    console.error("getSiteData: falling back to the deployed copy:", err);
+    return withDefaults(bundledContent as unknown as StoredData);
   }
 }
 
-export async function saveSiteData(data: SiteData): Promise<void> {
-  const token = getToken();
-  // Overwrite in place: one blob operation instead of list + delete + put.
-  // The delete was measured NOT to purge the CDN, so it bought nothing — the
-  // edge serves the previous copy for up to max-age either way.
-  //
-  // cacheControlMaxAge is set to the lowest value Vercel Blob honours: it clamps
-  // anything below 60s up to 60s. So an admin save can take up to a minute to
-  // appear on the public site. That is a platform floor, not something the code
-  // can shorten.
-  await put(DATA_KEY, JSON.stringify(data, null, 2), {
-    access: "public",
-    contentType: "application/json",
-    addRandomSuffix: false,
-    allowOverwrite: true,
-    cacheControlMaxAge: 60,
-    token,
-  });
-  // Expire the shared public copy now, so the next visitor reads the new data.
-  revalidateTag(SITE_DATA_TAG, { expire: 0 });
-}
-
-export async function uploadImage(
-  file: File,
-  folder: string
-): Promise<string> {
-  const token = getToken();
-  const filename = `${folder}/${Date.now()}-${file.name}`;
-  const blob = await put(filename, file, {
-    access: "public",
-    token,
-  });
-  return blob.url;
-}
-
-export async function deleteImage(url: string): Promise<void> {
-  try {
-    const token = getToken();
-    await del(url, { token });
-  } catch {
-    // ignore
+/**
+ * Apply a partial update and commit it. One retry if another save landed in
+ * between, re-reading first so that save is kept.
+ */
+export async function updateSiteData(patch: Partial<SiteData>): Promise<void> {
+  for (let attempt = 0; ; attempt++) {
+    const { data, sha } = await readLatest();
+    const next = { ...data, ...patch };
+    // Enquiries are emailed, not stored: keep visitor details out of the repo.
+    delete (next as Partial<SiteData>).contactSubmissions;
+    const sections = Object.keys(patch).join(", ") || "content";
+    try {
+      await writeRepoFile(
+        DATA_PATH,
+        Buffer.from(JSON.stringify(next, null, 2) + "\n", "utf8"),
+        `content: update ${sections} from the admin panel`,
+        sha
+      );
+      return;
+    } catch (err) {
+      if (err instanceof ContentStoreError && err.status === 409 && attempt === 0) continue;
+      throw err;
+    }
   }
 }
-

@@ -7,11 +7,8 @@ import TypewriterAccent from "@/components/TypewriterAccent";
 import { getSiteDataForPages } from "@/lib/data";
 import { readingTime } from "@/lib/markdown";
 
-// Server-rendered so search engines and link previews get the real titles and
-// excerpts in the HTML. Re-reads at most once a minute, matching the CDN's own
-// propagation floor and keeping blob operations off the per-visitor path.
-export const revalidate = 60;
-
+// Rendered at build time so search engines and link previews get the real
+// titles and excerpts in the HTML. Content changes arrive with a redeploy.
 export default async function BlogPage() {
   const data = await getSiteDataForPages();
 

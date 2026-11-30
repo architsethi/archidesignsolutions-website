@@ -20,7 +20,6 @@ export function useAdmin() {
 
 const navItems = [
   { href: "/admin", label: "Overview", icon: "◆" },
-  { href: "/admin/inbox", label: "Messages", icon: "⊠" },
   { href: "/admin/projects", label: "Projects", icon: "▦" },
   { href: "/admin/blog", label: "Blog", icon: "✎" },
   { href: "/admin/contact", label: "Business Info", icon: "✉" },

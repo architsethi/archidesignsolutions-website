@@ -1,36 +1,62 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# ArchiDesignSolutions website
 
-## Getting Started
-
-First, run the development server:
+The public site for ArchiDesignSolutions at [archidesignsolutions.com](https://archidesignsolutions.com).
+Next.js 16, React 19, TypeScript, CSS Modules. Hosted on Vercel; a push to `master`
+deploys to production.
 
 ```bash
-npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
+npm run dev      # http://localhost:3000
+npm run build    # must pass before pushing
 ```
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+## How content works
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+The repo is the content store. Nothing is read from a database or storage service
+while visitors browse.
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+| What | Where |
+|---|---|
+| All site content (projects, blog, gallery, team, testimonials, contact details) | `content/site-data.json` |
+| All imagery | `public/media/`, served at `/media/...` |
+| Data layer | `src/lib/data.ts` |
+| GitHub commit helper | `src/lib/github.ts` |
 
-## Learn More
+**Admin panel (`/admin`).** Saving commits `content/site-data.json` to `master`
+through the GitHub API, and Vercel redeploys. The panel reads the latest commit, so
+an editor sees a save at once; the public site follows in one to two minutes.
 
-To learn more about Next.js, take a look at the following resources:
+**Image uploads.** The admin panel commits each image to `public/media/<folder>/`.
+The commit subject starts with `media:`, which `vercel.json` tells Vercel not to
+build. The content save that follows triggers the deployment that ships both. Until
+then `src/app/media/[...path]/route.ts` serves the new image from the repo so
+previews work.
 
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
+**Contact form.** Each enquiry is emailed through Resend. Nothing is stored.
 
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
+## Environment variables (Vercel)
 
-## Deploy on Vercel
+| Variable | Needed for | Notes |
+|---|---|---|
+| `ADMIN_PASSWORD` | Admin panel login | |
+| `GITHUB_CONTENT_TOKEN` | Admin saves and uploads | Fine-grained token, this repo only, "Contents: read and write" |
+| `RESEND_API_KEY` | Contact form | |
+| `CONTACT_TO_EMAIL` | Contact form (optional) | Comma separated; defaults to the first email in the site's contact details |
+| `CONTACT_FROM_EMAIL` | Contact form (optional) | Must be a sender Resend allows for the account |
 
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
+In local development without `GITHUB_CONTENT_TOKEN`, admin saves and uploads write
+to the working tree instead of GitHub.
 
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+## Limits worth knowing
+
+- Vercel Hobby allows 100 deployments a day. Every commit counts, including skipped
+  `media:` commits.
+- Uploads pass through a Vercel function, so one image must stay under about 4 MB.
+  Resize large renders before uploading.
+- Vercel Blob is no longer used. It was blocked twice in 2026 for exceeding Hobby
+  limits, which took the site's images and content offline.
+
+## Editing content by hand
+
+Edit `content/site-data.json`, put any new images under `public/media/`, run
+`npm run build`, commit and push. See `../docs/adding-project-images.md` in the
+workspace for the project workflow.
