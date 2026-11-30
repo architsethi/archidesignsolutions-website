@@ -5,13 +5,14 @@ import Image from "next/image";
 import styles from "./page.module.css";
 import ScrollReveal from "@/components/ScrollReveal";
 import InteractiveGrid from "@/components/InteractiveGrid";
+import { localizeMedia } from "@/lib/media";
 import TypewriterAccent from "@/components/TypewriterAccent";
 
 /* Combined set: the home-page hero gallery + the real-project discipline images.
    Ordered to alternate exterior / interior / aerial so no two similar subjects sit
    adjacent as the strip scrolls. The Bicholi Hapsi high-rise appears in both source
    sets (same render) — kept once, from the discipline set. */
-const stripImages = [
+const stripImages = localizeMedia([
   { src: "https://yxn3us72dwnk0m94.public.blob.vercel-storage.com/gallery/1779632750197-Row-Housing-Bhopal_ArchiDesignSolutions.png", alt: "Row housing, Bhopal" },
   { src: "https://yxn3us72dwnk0m94.public.blob.vercel-storage.com/disciplines/02-interior-design.jpg", alt: "Residential interior, Emaar Continental" },
   { src: "https://yxn3us72dwnk0m94.public.blob.vercel-storage.com/gallery/1779632714569-Oracle-Complex-Indore-mIxed-Use-Architecture_archidesignsolutions.png", alt: "Commercial complex, Oracle One, Indore" },
@@ -24,7 +25,7 @@ const stripImages = [
   { src: "https://yxn3us72dwnk0m94.public.blob.vercel-storage.com/disciplines/05-town-planning.jpg", alt: "Holiday homes masterplan, Palm Springs, Bhopal" },
   { src: "https://yxn3us72dwnk0m94.public.blob.vercel-storage.com/disciplines/07-architectural-branding.jpg", alt: "Architectural branding, Palm Springs brochure" },
   { src: "https://yxn3us72dwnk0m94.public.blob.vercel-storage.com/gallery/1779642195913-Urban-Design_Palm-Springs-Indore.png", alt: "Urban design, Palm Springs, Bhopal" },
-];
+]);
 
 interface TeamMember {
   name: string;
@@ -94,7 +95,7 @@ const defaultVentures = [
     brandLetter: "AZ",
     url: "https://www.archzig.com",
     tagline: "Design the Future with Archzig",
-    followers: "140K+",
+    followers: "150K+",
     tags: ["500+ Freelancers", "AI-Integrated", "Global Delivery", "Scalable Services"],
     screenshot: "/images/archzig-screenshot.png",
   },
@@ -103,7 +104,7 @@ const defaultVentures = [
     brandLetter: "ATX",
     url: "https://www.instagram.com/architerrax",
     tagline: "The world's leading architecture community",
-    followers: "50K+",
+    followers: "70K+",
     tags: ["Education Platform", "Skill Development", "Community Driven", "Future-Ready"],
     screenshot: "/images/architerrax-screenshot.png",
   },
@@ -117,7 +118,7 @@ const pillars = [
   ];
 
   const [activePillar, setActivePillar] = useState("function");
-  const [team, setTeam] = useState<TeamMember[]>(fallbackTeam);
+  const [team, setTeam] = useState<TeamMember[]>(() => localizeMedia(fallbackTeam));
   const [ventures, setVentures] = useState(defaultVentures);
 
   useEffect(() => {

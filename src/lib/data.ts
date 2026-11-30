@@ -1,5 +1,6 @@
 import { put, list, del } from "@vercel/blob";
 import { unstable_cache, revalidateTag } from "next/cache";
+import { localizeMedia } from "./media";
 
 const DATA_KEY = "site-data.json";
 
@@ -395,6 +396,36 @@ export const defaultSiteData: SiteData = {
           ]
         }
       ]
+    },
+    {
+      "id": "praveen-mourya-interior",
+      "title": "Mr. Praveen Mourya's Interior",
+      "subtitle": "Triple-height staircase lobby",
+      "category": "Interior Design",
+      "categories": [
+        "Interior Design"
+      ],
+      "location": "Indore",
+      "year": "2026",
+      "description": "The arrival volume of a newly completed private residence, planned as a triple-height void that the stair switchbacks around. A custom cascade of hand-blown glass pendants drops the full height on blackened rods, each bell hung at a different length so the composition re-reads itself from every landing, while sand-toned hexagonal cladding inlaid with bronze medallions climbs the wall behind and is grazed by wall-washers. Slim black balusters and a solid teak handrail trace the flights without competing with the drop, and at ground level the stair opens onto a quiet seating lounge.",
+      "image": "https://yxn3us72dwnk0m94.public.blob.vercel-storage.com/projects/praveen-mourya-interior/staircase-lobby-01.jpg",
+      "featured": false,
+      "status": "completed",
+      "groups": [
+        {
+          "id": "staircase-lobby",
+          "label": "Staircase Lobby",
+          "images": [
+            "https://yxn3us72dwnk0m94.public.blob.vercel-storage.com/projects/praveen-mourya-interior/staircase-lobby-01.jpg",
+            "https://yxn3us72dwnk0m94.public.blob.vercel-storage.com/projects/praveen-mourya-interior/staircase-lobby-02.jpg",
+            "https://yxn3us72dwnk0m94.public.blob.vercel-storage.com/projects/praveen-mourya-interior/staircase-lobby-03.jpg",
+            "https://yxn3us72dwnk0m94.public.blob.vercel-storage.com/projects/praveen-mourya-interior/staircase-lobby-04.jpg",
+            "https://yxn3us72dwnk0m94.public.blob.vercel-storage.com/projects/praveen-mourya-interior/staircase-lobby-05.jpg",
+            "https://yxn3us72dwnk0m94.public.blob.vercel-storage.com/projects/praveen-mourya-interior/staircase-lobby-06.jpg",
+            "https://yxn3us72dwnk0m94.public.blob.vercel-storage.com/projects/praveen-mourya-interior/staircase-lobby-07.jpg"
+          ]
+        }
+      ]
     }
   ],
   blogs: [
@@ -467,6 +498,8 @@ async function fetchSiteDataJson(token: string): Promise<unknown | null> {
   const { blobs } = await list({ prefix: DATA_KEY, token });
   if (blobs.length === 0) return null;
   const res = await fetch(blobs[0].url, { cache: "no-store" });
+  // A blocked store answers 403 "Your store is blocked" as plain text.
+  if (!res.ok) throw new Error(`site-data fetch failed: ${res.status}`);
   return await res.json();
 }
 
@@ -545,11 +578,13 @@ const readSiteDataCached = unstable_cache(
 );
 
 export async function getSiteDataForPages(): Promise<SiteData> {
+  // Public output points mirrored images at /media (see lib/media.ts), so page
+  // views never touch Blob for imagery. Admin reads keep the raw Blob URLs.
   try {
-    return await readSiteDataCached();
+    return localizeMedia(await readSiteDataCached());
   } catch (err) {
     console.error("getSiteDataForPages error:", err);
-    return defaultSiteData;
+    return localizeMedia(defaultSiteData);
   }
 }
 

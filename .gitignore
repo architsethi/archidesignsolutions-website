@@ -42,3 +42,12 @@ next-env.d.ts
 
 .vercel
 .env*
+
+# agent tooling — local only, may reference credentials
+.claude/
+.claude.json
+CLAUDE.local.md
+
+# throwaway upload/migration scripts (they read .env.local)
+tmp-*
+*.backup.json

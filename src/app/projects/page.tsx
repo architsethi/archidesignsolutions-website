@@ -7,6 +7,7 @@ import { Suspense } from "react";
 import styles from "./page.module.css";
 import ScrollReveal from "@/components/ScrollReveal";
 import InteractiveGrid from "@/components/InteractiveGrid";
+import { localizeMedia } from "@/lib/media";
 import TypewriterAccent from "@/components/TypewriterAccent";
 
 import {
@@ -277,6 +278,36 @@ const fallbackProjects: Project[] = [
         ]
       }
     ]
+  },
+  {
+    "id": "praveen-mourya-interior",
+    "title": "Mr. Praveen Mourya's Interior",
+    "subtitle": "Triple-height staircase lobby",
+    "category": "Interior Design",
+    "categories": [
+      "Interior Design"
+    ],
+    "location": "Indore",
+    "year": "2026",
+    "description": "The arrival volume of a newly completed private residence, planned as a triple-height void that the stair switchbacks around. A custom cascade of hand-blown glass pendants drops the full height on blackened rods, each bell hung at a different length so the composition re-reads itself from every landing, while sand-toned hexagonal cladding inlaid with bronze medallions climbs the wall behind and is grazed by wall-washers. Slim black balusters and a solid teak handrail trace the flights without competing with the drop, and at ground level the stair opens onto a quiet seating lounge.",
+    "image": "https://yxn3us72dwnk0m94.public.blob.vercel-storage.com/projects/praveen-mourya-interior/staircase-lobby-01.jpg",
+    "featured": false,
+    "status": "completed",
+    "groups": [
+      {
+        "id": "staircase-lobby",
+        "label": "Staircase Lobby",
+        "images": [
+          "https://yxn3us72dwnk0m94.public.blob.vercel-storage.com/projects/praveen-mourya-interior/staircase-lobby-01.jpg",
+          "https://yxn3us72dwnk0m94.public.blob.vercel-storage.com/projects/praveen-mourya-interior/staircase-lobby-02.jpg",
+          "https://yxn3us72dwnk0m94.public.blob.vercel-storage.com/projects/praveen-mourya-interior/staircase-lobby-03.jpg",
+          "https://yxn3us72dwnk0m94.public.blob.vercel-storage.com/projects/praveen-mourya-interior/staircase-lobby-04.jpg",
+          "https://yxn3us72dwnk0m94.public.blob.vercel-storage.com/projects/praveen-mourya-interior/staircase-lobby-05.jpg",
+          "https://yxn3us72dwnk0m94.public.blob.vercel-storage.com/projects/praveen-mourya-interior/staircase-lobby-06.jpg",
+          "https://yxn3us72dwnk0m94.public.blob.vercel-storage.com/projects/praveen-mourya-interior/staircase-lobby-07.jpg"
+        ]
+      }
+    ]
   }
 ];
 
@@ -449,7 +480,7 @@ function ProjectsContent() {
     const decoded = filterParam ? decodeURIComponent(filterParam) : "";
     return defaultCategories.includes(decoded) ? decoded : "All";
   });
-  const [projects, setProjects] = useState<Project[]>(fallbackProjects);
+  const [projects, setProjects] = useState<Project[]>(() => localizeMedia(fallbackProjects));
   const [selectedProject, setSelectedProject] = useState<Project | null>(null);
 
   const categories = (() => {
