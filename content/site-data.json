@@ -116,16 +116,6 @@
           ]
         },
         {
-          "id": "new-views",
-          "label": "New Views",
-          "images": [
-            "/media/projects/bicholi-hapsi-high-rise/new-views-01.jpg",
-            "/media/projects/bicholi-hapsi-high-rise/new-views-02.jpg",
-            "/media/projects/bicholi-hapsi-high-rise/new-views-03.jpg",
-            "/media/projects/bicholi-hapsi-high-rise/new-views-04.jpg"
-          ]
-        },
-        {
           "id": "the-homes-inside",
           "label": "The Homes Inside",
           "images": [
@@ -184,24 +174,12 @@
           ]
         },
         {
-          "id": "the-towers-and-the-gate",
-          "label": "The Towers and the Gate",
+          "id": "design-views",
+          "label": "Design Views",
           "images": [
-            "/media/projects/shalimar-fortleza/the-towers-and-the-gate-01.jpg",
-            "/media/projects/shalimar-fortleza/the-towers-and-the-gate-02.jpg",
-            "/media/projects/shalimar-fortleza/the-towers-and-the-gate-03.jpg",
-            "/media/projects/shalimar-fortleza/the-towers-and-the-gate-04.jpg",
-            "/media/projects/shalimar-fortleza/the-towers-and-the-gate-05.jpg"
-          ]
-        },
-        {
-          "id": "the-clubhouse-court-and-tower-lobby",
-          "label": "The Clubhouse Court and Tower Lobby",
-          "images": [
-            "/media/projects/shalimar-fortleza/the-clubhouse-court-and-tower-lobby-01.jpg",
             "/media/projects/shalimar-fortleza/the-clubhouse-court-and-tower-lobby-02.jpg",
-            "/media/projects/shalimar-fortleza/the-clubhouse-court-and-tower-lobby-03.jpg",
-            "/media/projects/shalimar-fortleza/the-clubhouse-court-and-tower-lobby-04.jpg"
+            "/media/projects/shalimar-fortleza/the-clubhouse-court-and-tower-lobby-04.jpg",
+            "/media/projects/shalimar-fortleza/the-towers-and-the-gate-05.jpg"
           ]
         }
       ]
@@ -274,27 +252,6 @@
             "/media/projects/palm-springs/render-08-street-view.jpg",
             "/media/projects/palm-springs/render-09-waterside-aerial.jpg"
           ]
-        },
-        {
-          "id": "the-a-frame-villa",
-          "label": "The A-Frame Villa",
-          "images": [
-            "/media/projects/palm-springs-bhopal/the-a-frame-villa-01.jpg",
-            "/media/projects/palm-springs-bhopal/the-a-frame-villa-02.jpg",
-            "/media/projects/palm-springs-bhopal/the-a-frame-villa-03.jpg",
-            "/media/projects/palm-springs-bhopal/the-a-frame-villa-04.jpg",
-            "/media/projects/palm-springs-bhopal/the-a-frame-villa-05.jpg"
-          ]
-        },
-        {
-          "id": "the-community",
-          "label": "The Community",
-          "images": [
-            "/media/projects/palm-springs-bhopal/the-community-01.jpg",
-            "/media/projects/palm-springs-bhopal/the-community-02.jpg",
-            "/media/projects/palm-springs-bhopal/the-community-03.jpg",
-            "/media/projects/palm-springs-bhopal/the-community-04.jpg"
-          ]
         }
       ]
     },
@@ -321,17 +278,6 @@
             "/media/projects/shobha-jain-residence/living-room-02.jpg",
             "/media/projects/shobha-jain-residence/living-room-03.jpg",
             "/media/projects/shobha-jain-residence/living-room-04.jpg"
-          ]
-        },
-        {
-          "id": "living-and-dining",
-          "label": "Living and Dining",
-          "images": [
-            "/media/projects/shobha-jain-residence/living-and-dining-01.jpg",
-            "/media/projects/shobha-jain-residence/living-and-dining-02.jpg",
-            "/media/projects/shobha-jain-residence/living-and-dining-03.jpg",
-            "/media/projects/shobha-jain-residence/living-and-dining-04.jpg",
-            "/media/projects/shobha-jain-residence/living-and-dining-05.jpg"
           ]
         }
       ]
@@ -451,31 +397,6 @@
             "/media/projects/praveen-mourya-interior/staircase-lobby-06.jpg",
             "/media/projects/praveen-mourya-interior/staircase-lobby-07.jpg"
           ]
-        },
-        {
-          "id": "living-spaces",
-          "label": "Living Spaces",
-          "images": [
-            "/media/projects/praveen-mourya-interior/living-spaces-01.jpg",
-            "/media/projects/praveen-mourya-interior/living-spaces-02.jpg",
-            "/media/projects/praveen-mourya-interior/living-spaces-03.jpg",
-            "/media/projects/praveen-mourya-interior/living-spaces-04.jpg",
-            "/media/projects/praveen-mourya-interior/living-spaces-05.jpg",
-            "/media/projects/praveen-mourya-interior/living-spaces-06.jpg",
-            "/media/projects/praveen-mourya-interior/living-spaces-07.jpg"
-          ]
-        },
-        {
-          "id": "bedrooms-and-bath",
-          "label": "Bedrooms and Bath",
-          "images": [
-            "/media/projects/praveen-mourya-interior/bedrooms-and-bath-01.jpg",
-            "/media/projects/praveen-mourya-interior/bedrooms-and-bath-02.jpg",
-            "/media/projects/praveen-mourya-interior/bedrooms-and-bath-03.jpg",
-            "/media/projects/praveen-mourya-interior/bedrooms-and-bath-04.jpg",
-            "/media/projects/praveen-mourya-interior/bedrooms-and-bath-05.jpg",
-            "/media/projects/praveen-mourya-interior/bedrooms-and-bath-06.jpg"
-          ]
         }
       ]
     },
@@ -576,9 +497,6 @@
             "/media/projects/ashirwad-greens/township-01.jpg",
             "/media/projects/ashirwad-greens/township-02.jpg",
             "/media/projects/ashirwad-greens/township-03.jpg",
-            "/media/projects/ashirwad-greens/township-04.jpg",
-            "/media/projects/ashirwad-greens/township-05.jpg",
-            "/media/projects/ashirwad-greens/township-06.jpg",
             "/media/projects/ashirwad-greens/township-07.jpg"
           ]
         },
@@ -980,7 +898,7 @@
     {
       "id": "kabra-memorial-public-school",
       "title": "Kabra Memorial Public School",
-      "subtitle": "A school campus in Gadarwara: buildings, master plan and gardens",
+      "subtitle": "A built school campus in Gadarwara, shown in design views",
       "category": "Architectural Design",
       "categories": [
         "Architectural Design",
@@ -988,7 +906,7 @@
       ],
       "location": "Gadarwara, Dist. Narsinghpur, Madhya Pradesh",
       "year": "",
-      "description": "Master planning of the entire campus, architectural design of the school and hostel buildings, and landscape design for the gardens and sports areas of Kabra Memorial Public School, Gadarwara. The main two-storey block curves around a large circle on its roof, with continuous white rounded bands wrapping the windows and the entrance over brick and olive plaster, and a circular amphitheatre garden beside the entrance court. In the solar-system garden, elliptical orbit paths, fibreglass planet spheres on low plinths and a raised sun let children learn the solar system by walking it. The school is built; project architect: Ar. Amit Sethi.",
+      "description": "Master planning of the entire campus, architectural design of the school and hostel buildings, and landscape design for the gardens and sports areas of Kabra Memorial Public School, Gadarwara. The main two-storey block curves around a large circle on its roof, with continuous white rounded bands wrapping the windows and the entrance over brick and olive plaster, and a circular amphitheatre garden beside the entrance court. The design for the solar-system garden lays out elliptical orbit paths, fibreglass planet spheres on low plinths and a raised sun, so children can learn the solar system by walking it. The school is built; project architect: Ar. Amit Sethi.",
       "image": "/media/projects/kabra-memorial-public-school/campus-and-gardens-01.jpg",
       "featured": false,
       "status": "completed",
@@ -1057,8 +975,8 @@
       ]
     },
     {
-      "id": "nikhil-restaurant",
-      "title": "Nikhil Restaurant",
+      "id": "open-air-garden-restaurant",
+      "title": "Open-Air Garden Restaurant",
       "subtitle": "An open-air garden restaurant under a steel-truss canopy",
       "category": "Architectural Design",
       "categories": [
@@ -1068,7 +986,7 @@
       "location": "",
       "year": "",
       "description": "A design for an open-air restaurant that sets rows of timber tables across a lawn with stone paths between them. The busier life of the place gathers under one long steel-truss canopy: a lounge, an air-hockey and foosball corner, a counter, and a ceiling of teal, terracotta and white panels strung with bulbs. Along its edge run a paved dining terrace and a sand court with a swing and cube seats for children.",
-      "image": "/media/projects/nikhil-restaurant/lawn-and-canopy-01.jpg",
+      "image": "/media/projects/open-air-garden-restaurant/lawn-and-canopy-01.jpg",
       "featured": false,
       "status": "concept",
       "groups": [
@@ -1076,11 +994,11 @@
           "id": "lawn-and-canopy",
           "label": "Lawn and Canopy",
           "images": [
-            "/media/projects/nikhil-restaurant/lawn-and-canopy-01.jpg",
-            "/media/projects/nikhil-restaurant/lawn-and-canopy-02.jpg",
-            "/media/projects/nikhil-restaurant/lawn-and-canopy-03.jpg",
-            "/media/projects/nikhil-restaurant/lawn-and-canopy-04.jpg",
-            "/media/projects/nikhil-restaurant/lawn-and-canopy-05.jpg"
+            "/media/projects/open-air-garden-restaurant/lawn-and-canopy-01.jpg",
+            "/media/projects/open-air-garden-restaurant/lawn-and-canopy-02.jpg",
+            "/media/projects/open-air-garden-restaurant/lawn-and-canopy-03.jpg",
+            "/media/projects/open-air-garden-restaurant/lawn-and-canopy-04.jpg",
+            "/media/projects/open-air-garden-restaurant/lawn-and-canopy-05.jpg"
           ]
         }
       ]
