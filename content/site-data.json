@@ -114,6 +114,26 @@
             "/media/projects/bicholi-hapsi-high-rise/drawing-06-4bhk-unit-plan.jpg",
             "/media/projects/bicholi-hapsi-high-rise/drawing-07-3bhk-unit-plan.jpg"
           ]
+        },
+        {
+          "id": "new-views",
+          "label": "New Views",
+          "images": [
+            "/media/projects/bicholi-hapsi-high-rise/new-views-01.jpg",
+            "/media/projects/bicholi-hapsi-high-rise/new-views-02.jpg",
+            "/media/projects/bicholi-hapsi-high-rise/new-views-03.jpg",
+            "/media/projects/bicholi-hapsi-high-rise/new-views-04.jpg"
+          ]
+        },
+        {
+          "id": "the-homes-inside",
+          "label": "The Homes Inside",
+          "images": [
+            "/media/projects/bicholi-hapsi-high-rise/the-homes-inside-01.jpg",
+            "/media/projects/bicholi-hapsi-high-rise/the-homes-inside-02.jpg",
+            "/media/projects/bicholi-hapsi-high-rise/the-homes-inside-03.jpg",
+            "/media/projects/bicholi-hapsi-high-rise/the-homes-inside-04.jpg"
+          ]
         }
       ]
     },
@@ -161,6 +181,27 @@
             "/media/projects/shalimar-fortleza/construction-01-tower-facade.jpg",
             "/media/projects/shalimar-fortleza/construction-02-structure.jpg",
             "/media/projects/shalimar-fortleza/construction-03-site-progress.jpg"
+          ]
+        },
+        {
+          "id": "the-towers-and-the-gate",
+          "label": "The Towers and the Gate",
+          "images": [
+            "/media/projects/shalimar-fortleza/the-towers-and-the-gate-01.jpg",
+            "/media/projects/shalimar-fortleza/the-towers-and-the-gate-02.jpg",
+            "/media/projects/shalimar-fortleza/the-towers-and-the-gate-03.jpg",
+            "/media/projects/shalimar-fortleza/the-towers-and-the-gate-04.jpg",
+            "/media/projects/shalimar-fortleza/the-towers-and-the-gate-05.jpg"
+          ]
+        },
+        {
+          "id": "the-clubhouse-court-and-tower-lobby",
+          "label": "The Clubhouse Court and Tower Lobby",
+          "images": [
+            "/media/projects/shalimar-fortleza/the-clubhouse-court-and-tower-lobby-01.jpg",
+            "/media/projects/shalimar-fortleza/the-clubhouse-court-and-tower-lobby-02.jpg",
+            "/media/projects/shalimar-fortleza/the-clubhouse-court-and-tower-lobby-03.jpg",
+            "/media/projects/shalimar-fortleza/the-clubhouse-court-and-tower-lobby-04.jpg"
           ]
         }
       ]
@@ -233,13 +274,34 @@
             "/media/projects/palm-springs/render-08-street-view.jpg",
             "/media/projects/palm-springs/render-09-waterside-aerial.jpg"
           ]
+        },
+        {
+          "id": "the-a-frame-villa",
+          "label": "The A-Frame Villa",
+          "images": [
+            "/media/projects/palm-springs-bhopal/the-a-frame-villa-01.jpg",
+            "/media/projects/palm-springs-bhopal/the-a-frame-villa-02.jpg",
+            "/media/projects/palm-springs-bhopal/the-a-frame-villa-03.jpg",
+            "/media/projects/palm-springs-bhopal/the-a-frame-villa-04.jpg",
+            "/media/projects/palm-springs-bhopal/the-a-frame-villa-05.jpg"
+          ]
+        },
+        {
+          "id": "the-community",
+          "label": "The Community",
+          "images": [
+            "/media/projects/palm-springs-bhopal/the-community-01.jpg",
+            "/media/projects/palm-springs-bhopal/the-community-02.jpg",
+            "/media/projects/palm-springs-bhopal/the-community-03.jpg",
+            "/media/projects/palm-springs-bhopal/the-community-04.jpg"
+          ]
         }
       ]
     },
     {
       "id": "shobha-jain-residence",
-      "title": "Shobha Jain Residence",
-      "subtitle": "MARKER-1785436582763",
+      "title": "Mr and Mrs Jain's Apartment",
+      "subtitle": "Living and dining interior",
       "category": "Interior Design",
       "categories": [
         "Interior Design"
@@ -259,6 +321,17 @@
             "/media/projects/shobha-jain-residence/living-room-02.jpg",
             "/media/projects/shobha-jain-residence/living-room-03.jpg",
             "/media/projects/shobha-jain-residence/living-room-04.jpg"
+          ]
+        },
+        {
+          "id": "living-and-dining",
+          "label": "Living and Dining",
+          "images": [
+            "/media/projects/shobha-jain-residence/living-and-dining-01.jpg",
+            "/media/projects/shobha-jain-residence/living-and-dining-02.jpg",
+            "/media/projects/shobha-jain-residence/living-and-dining-03.jpg",
+            "/media/projects/shobha-jain-residence/living-and-dining-04.jpg",
+            "/media/projects/shobha-jain-residence/living-and-dining-05.jpg"
           ]
         }
       ]
@@ -288,6 +361,29 @@
             "/media/projects/bhatnagar-residence/concept-04-living-room.jpg",
             "/media/projects/bhatnagar-residence/concept-05-living-room.jpg"
           ]
+        },
+        {
+          "id": "master-bedroom",
+          "label": "Master Bedroom",
+          "images": [
+            "/media/projects/bhatnagar-residence/master-bedroom-01.jpg",
+            "/media/projects/bhatnagar-residence/master-bedroom-02.jpg",
+            "/media/projects/bhatnagar-residence/master-bedroom-03.jpg",
+            "/media/projects/bhatnagar-residence/master-bedroom-04.jpg",
+            "/media/projects/bhatnagar-residence/master-bedroom-05.jpg",
+            "/media/projects/bhatnagar-residence/master-bedroom-06.jpg",
+            "/media/projects/bhatnagar-residence/master-bedroom-07.jpg"
+          ]
+        },
+        {
+          "id": "bedrooms-and-study",
+          "label": "Bedrooms and Study",
+          "images": [
+            "/media/projects/bhatnagar-residence/bedrooms-and-study-01.jpg",
+            "/media/projects/bhatnagar-residence/bedrooms-and-study-02.jpg",
+            "/media/projects/bhatnagar-residence/bedrooms-and-study-03.jpg",
+            "/media/projects/bhatnagar-residence/bedrooms-and-study-04.jpg"
+          ]
         }
       ]
     },
@@ -315,6 +411,15 @@
             "/media/projects/rathi-residence/living-room-03.jpg",
             "/media/projects/rathi-residence/living-room-04.jpg",
             "/media/projects/rathi-residence/living-room-05.jpg"
+          ]
+        },
+        {
+          "id": "kitchen",
+          "label": "Kitchen",
+          "images": [
+            "/media/projects/rathi-residence/kitchen-01.jpg",
+            "/media/projects/rathi-residence/kitchen-02.jpg",
+            "/media/projects/rathi-residence/kitchen-03.jpg"
           ]
         }
       ]
@@ -345,6 +450,881 @@
             "/media/projects/praveen-mourya-interior/staircase-lobby-05.jpg",
             "/media/projects/praveen-mourya-interior/staircase-lobby-06.jpg",
             "/media/projects/praveen-mourya-interior/staircase-lobby-07.jpg"
+          ]
+        },
+        {
+          "id": "living-spaces",
+          "label": "Living Spaces",
+          "images": [
+            "/media/projects/praveen-mourya-interior/living-spaces-01.jpg",
+            "/media/projects/praveen-mourya-interior/living-spaces-02.jpg",
+            "/media/projects/praveen-mourya-interior/living-spaces-03.jpg",
+            "/media/projects/praveen-mourya-interior/living-spaces-04.jpg",
+            "/media/projects/praveen-mourya-interior/living-spaces-05.jpg",
+            "/media/projects/praveen-mourya-interior/living-spaces-06.jpg",
+            "/media/projects/praveen-mourya-interior/living-spaces-07.jpg"
+          ]
+        },
+        {
+          "id": "bedrooms-and-bath",
+          "label": "Bedrooms and Bath",
+          "images": [
+            "/media/projects/praveen-mourya-interior/bedrooms-and-bath-01.jpg",
+            "/media/projects/praveen-mourya-interior/bedrooms-and-bath-02.jpg",
+            "/media/projects/praveen-mourya-interior/bedrooms-and-bath-03.jpg",
+            "/media/projects/praveen-mourya-interior/bedrooms-and-bath-04.jpg",
+            "/media/projects/praveen-mourya-interior/bedrooms-and-bath-05.jpg",
+            "/media/projects/praveen-mourya-interior/bedrooms-and-bath-06.jpg"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "shubham-shukla-residence",
+      "title": "Shubham Shukla Residence",
+      "subtitle": "A house of curves, arches and timber",
+      "category": "Architectural Design",
+      "categories": [
+        "Architectural Design",
+        "Interior Design"
+      ],
+      "location": "Indore",
+      "year": "",
+      "description": "A residence for Mr. Shubham Shukla in Indore, designed around rounded corners: a wrapped, rounded upper volume floats over the ground floor, framed by vertical timber fins and arched glazing. At night, cove lighting traces every curve. Inside, a double-height living room rises past a lit, rounded wall panel, and the main bedroom opens to the garden through a full-height arched window.",
+      "image": "/media/projects/shubham-shukla-residence/exterior-and-interiors-01.jpg",
+      "featured": false,
+      "status": "concept",
+      "groups": [
+        {
+          "id": "exterior-and-interiors",
+          "label": "Exterior and Interiors",
+          "images": [
+            "/media/projects/shubham-shukla-residence/exterior-and-interiors-01.jpg",
+            "/media/projects/shubham-shukla-residence/exterior-and-interiors-02.jpg",
+            "/media/projects/shubham-shukla-residence/exterior-and-interiors-03.jpg",
+            "/media/projects/shubham-shukla-residence/exterior-and-interiors-04.jpg",
+            "/media/projects/shubham-shukla-residence/exterior-and-interiors-05.jpg"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "joint-family-house-surat",
+      "title": "Joint Family House, Surat",
+      "subtitle": "A home for three generations around a spiral stair",
+      "category": "Interior Design",
+      "categories": [
+        "Interior Design"
+      ],
+      "location": "Surat",
+      "year": "",
+      "description": "Interiors for a joint family home in Surat, planned around a sculptural spiral stair that rises out of an indoor garden. The living room is warm and grounded, with cognac leather seating, marble-veined floors, carved wall medallions and a cloud-like chandelier, and the dining room sits beside glass-fronted walnut cabinets and an arched prayer niche. Upstairs, the main bedroom has a wave-shaped upholstered headboard wall lit along its curve; the other bedrooms layer textured wall panels, backlit strips, timber, stone and soft greys.",
+      "image": "/media/projects/joint-family-house-surat/living-and-dining-01.jpg",
+      "featured": false,
+      "status": "concept",
+      "groups": [
+        {
+          "id": "living-and-dining",
+          "label": "Living and Dining",
+          "images": [
+            "/media/projects/joint-family-house-surat/living-and-dining-01.jpg",
+            "/media/projects/joint-family-house-surat/living-and-dining-02.jpg",
+            "/media/projects/joint-family-house-surat/living-and-dining-03.jpg",
+            "/media/projects/joint-family-house-surat/living-and-dining-04.jpg"
+          ]
+        },
+        {
+          "id": "the-master-bedroom",
+          "label": "The Master Bedroom",
+          "images": [
+            "/media/projects/joint-family-house-surat/the-master-bedroom-01.jpg",
+            "/media/projects/joint-family-house-surat/the-master-bedroom-02.jpg",
+            "/media/projects/joint-family-house-surat/the-master-bedroom-03.jpg"
+          ]
+        },
+        {
+          "id": "bedrooms",
+          "label": "Bedrooms",
+          "images": [
+            "/media/projects/joint-family-house-surat/bedrooms-01.jpg",
+            "/media/projects/joint-family-house-surat/bedrooms-02.jpg",
+            "/media/projects/joint-family-house-surat/bedrooms-03.jpg"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ashirwad-greens",
+      "title": "Ashirwad Greens",
+      "subtitle": "Plotted township and its gardens, Amlikheda",
+      "category": "Landscape Design",
+      "categories": [
+        "Landscape Design",
+        "Town Planning"
+      ],
+      "location": "Amlikheda, Indore",
+      "year": "",
+      "description": "Ashirwad Greens is a plotted township at Amlikheda, Indore. Its arrival is a rhythm of tall gabled arches in fluted off-white panels over dark stone. Inside, a series of gardens carry the same language: stone portals, a palm court of stepped lawn terraces, a lawn with a pavilion, a red brick walking loop, a children's play garden, a fountain plaza, a sunken amphitheatre, a corner plaza and a linear walk leading to a small sandstone temple.",
+      "image": "/media/projects/ashirwad-greens/the-amphitheatre-01.jpg",
+      "featured": false,
+      "status": "concept",
+      "groups": [
+        {
+          "id": "township",
+          "label": "Township",
+          "images": [
+            "/media/projects/ashirwad-greens/township-01.jpg",
+            "/media/projects/ashirwad-greens/township-02.jpg",
+            "/media/projects/ashirwad-greens/township-03.jpg",
+            "/media/projects/ashirwad-greens/township-04.jpg",
+            "/media/projects/ashirwad-greens/township-05.jpg",
+            "/media/projects/ashirwad-greens/township-06.jpg",
+            "/media/projects/ashirwad-greens/township-07.jpg"
+          ]
+        },
+        {
+          "id": "the-stone-portals",
+          "label": "The Stone Portals",
+          "images": [
+            "/media/projects/ashirwad-greens/the-stone-portals-01.jpg",
+            "/media/projects/ashirwad-greens/the-stone-portals-02.jpg",
+            "/media/projects/ashirwad-greens/the-stone-portals-03.jpg",
+            "/media/projects/ashirwad-greens/the-stone-portals-04.jpg"
+          ]
+        },
+        {
+          "id": "the-palm-court",
+          "label": "The Palm Court",
+          "images": [
+            "/media/projects/ashirwad-greens/the-palm-court-01.jpg",
+            "/media/projects/ashirwad-greens/the-palm-court-02.jpg",
+            "/media/projects/ashirwad-greens/the-palm-court-03.jpg",
+            "/media/projects/ashirwad-greens/the-palm-court-04.jpg"
+          ]
+        },
+        {
+          "id": "the-lawn-and-pavilion",
+          "label": "The Lawn and Pavilion",
+          "images": [
+            "/media/projects/ashirwad-greens/the-lawn-and-pavilion-01.jpg",
+            "/media/projects/ashirwad-greens/the-lawn-and-pavilion-02.jpg",
+            "/media/projects/ashirwad-greens/the-lawn-and-pavilion-03.jpg",
+            "/media/projects/ashirwad-greens/the-lawn-and-pavilion-04.jpg"
+          ]
+        },
+        {
+          "id": "the-walking-loop",
+          "label": "The Walking Loop",
+          "images": [
+            "/media/projects/ashirwad-greens/the-walking-loop-01.jpg",
+            "/media/projects/ashirwad-greens/the-walking-loop-02.jpg",
+            "/media/projects/ashirwad-greens/the-walking-loop-03.jpg",
+            "/media/projects/ashirwad-greens/the-walking-loop-04.jpg"
+          ]
+        },
+        {
+          "id": "the-childrens-play-garden",
+          "label": "The Children's Play Garden",
+          "images": [
+            "/media/projects/ashirwad-greens/the-childrens-play-garden-01.jpg",
+            "/media/projects/ashirwad-greens/the-childrens-play-garden-02.jpg",
+            "/media/projects/ashirwad-greens/the-childrens-play-garden-03.jpg",
+            "/media/projects/ashirwad-greens/the-childrens-play-garden-04.jpg"
+          ]
+        },
+        {
+          "id": "the-fountain-plaza",
+          "label": "The Fountain Plaza",
+          "images": [
+            "/media/projects/ashirwad-greens/the-fountain-plaza-01.jpg",
+            "/media/projects/ashirwad-greens/the-fountain-plaza-02.jpg",
+            "/media/projects/ashirwad-greens/the-fountain-plaza-03.jpg",
+            "/media/projects/ashirwad-greens/the-fountain-plaza-04.jpg"
+          ]
+        },
+        {
+          "id": "the-amphitheatre",
+          "label": "The Amphitheatre",
+          "images": [
+            "/media/projects/ashirwad-greens/the-amphitheatre-01.jpg",
+            "/media/projects/ashirwad-greens/the-amphitheatre-02.jpg",
+            "/media/projects/ashirwad-greens/the-amphitheatre-03.jpg",
+            "/media/projects/ashirwad-greens/the-amphitheatre-04.jpg",
+            "/media/projects/ashirwad-greens/the-amphitheatre-05.jpg"
+          ]
+        },
+        {
+          "id": "the-corner-plaza",
+          "label": "The Corner Plaza",
+          "images": [
+            "/media/projects/ashirwad-greens/the-corner-plaza-01.jpg",
+            "/media/projects/ashirwad-greens/the-corner-plaza-02.jpg",
+            "/media/projects/ashirwad-greens/the-corner-plaza-03.jpg"
+          ]
+        },
+        {
+          "id": "the-temple-walk",
+          "label": "The Temple Walk",
+          "images": [
+            "/media/projects/ashirwad-greens/the-temple-walk-01.jpg",
+            "/media/projects/ashirwad-greens/the-temple-walk-02.jpg",
+            "/media/projects/ashirwad-greens/the-temple-walk-03.jpg",
+            "/media/projects/ashirwad-greens/the-temple-walk-04.jpg",
+            "/media/projects/ashirwad-greens/the-temple-walk-05.jpg"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "sahu-residence",
+      "title": "Sahu Residence",
+      "subtitle": "Four elevation options for one home",
+      "category": "Architectural Design",
+      "categories": [
+        "Architectural Design"
+      ],
+      "location": "Indore",
+      "year": "",
+      "description": "Four elevation options for the Sahu Residence in Indore. Option 1 uses angled board-formed concrete fins, teak cladding and deep shading balconies; Option 2 wraps each balcony in a folded white frame against dark stone and timber; Option 3 builds the elevation around a classical arch in dark brown brick and white plaster; Option 4 holds the upper floors in a crisp white cantilevered frame against charcoal cladding with timber louvres and planters.",
+      "image": "/media/projects/sahu-residence/option-2-01.jpg",
+      "featured": false,
+      "status": "concept",
+      "groups": [
+        {
+          "id": "option-1",
+          "label": "Option 1",
+          "images": [
+            "/media/projects/sahu-residence/option-1-01.jpg",
+            "/media/projects/sahu-residence/option-1-02.jpg",
+            "/media/projects/sahu-residence/option-1-03.jpg",
+            "/media/projects/sahu-residence/option-1-04.jpg",
+            "/media/projects/sahu-residence/option-1-05.jpg"
+          ]
+        },
+        {
+          "id": "option-2",
+          "label": "Option 2",
+          "images": [
+            "/media/projects/sahu-residence/option-2-01.jpg",
+            "/media/projects/sahu-residence/option-2-02.jpg",
+            "/media/projects/sahu-residence/option-2-03.jpg",
+            "/media/projects/sahu-residence/option-2-04.jpg",
+            "/media/projects/sahu-residence/option-2-05.jpg",
+            "/media/projects/sahu-residence/option-2-06.jpg"
+          ]
+        },
+        {
+          "id": "option-3",
+          "label": "Option 3",
+          "images": [
+            "/media/projects/sahu-residence/option-3-01.jpg",
+            "/media/projects/sahu-residence/option-3-02.jpg",
+            "/media/projects/sahu-residence/option-3-03.jpg",
+            "/media/projects/sahu-residence/option-3-04.jpg",
+            "/media/projects/sahu-residence/option-3-05.jpg",
+            "/media/projects/sahu-residence/option-3-06.jpg"
+          ]
+        },
+        {
+          "id": "option-4",
+          "label": "Option 4",
+          "images": [
+            "/media/projects/sahu-residence/option-4-01.jpg",
+            "/media/projects/sahu-residence/option-4-02.jpg",
+            "/media/projects/sahu-residence/option-4-03.jpg",
+            "/media/projects/sahu-residence/option-4-04.jpg",
+            "/media/projects/sahu-residence/option-4-05.jpg",
+            "/media/projects/sahu-residence/option-4-06.jpg"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "sogani-residence",
+      "title": "Sogani Residence",
+      "subtitle": "Three front elevation options for a narrow plot",
+      "category": "Architectural Design",
+      "categories": [
+        "Architectural Design"
+      ],
+      "location": "Indore",
+      "year": "",
+      "description": "On a narrow plot in Indore, the front elevation carries the whole character of the Sogani Residence, and three directions were explored. Option 1 frames the three storeys in tall off-white arches set into charcoal stone, with brick, timber and glass inside them. Option 2 layers fluted white pylons over sandstone and warm timber with charcoal steel. Option 3 is a white plaster box frame with walnut timber, charcoal fins, a black pergola crown and creepers at every level.",
+      "image": "/media/projects/sogani-residence/option-2-01.jpg",
+      "featured": false,
+      "status": "concept",
+      "groups": [
+        {
+          "id": "option-1",
+          "label": "Option 1",
+          "images": [
+            "/media/projects/sogani-residence/option-1-01.jpg",
+            "/media/projects/sogani-residence/option-1-02.jpg",
+            "/media/projects/sogani-residence/option-1-03.jpg",
+            "/media/projects/sogani-residence/option-1-04.jpg",
+            "/media/projects/sogani-residence/option-1-05.jpg"
+          ]
+        },
+        {
+          "id": "option-2",
+          "label": "Option 2",
+          "images": [
+            "/media/projects/sogani-residence/option-2-01.jpg",
+            "/media/projects/sogani-residence/option-2-02.jpg",
+            "/media/projects/sogani-residence/option-2-03.jpg",
+            "/media/projects/sogani-residence/option-2-04.jpg",
+            "/media/projects/sogani-residence/option-2-05.jpg"
+          ]
+        },
+        {
+          "id": "option-3",
+          "label": "Option 3",
+          "images": [
+            "/media/projects/sogani-residence/option-3-01.jpg",
+            "/media/projects/sogani-residence/option-3-02.jpg",
+            "/media/projects/sogani-residence/option-3-03.jpg",
+            "/media/projects/sogani-residence/option-3-04.jpg",
+            "/media/projects/sogani-residence/option-3-05.jpg",
+            "/media/projects/sogani-residence/option-3-06.jpg"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "luckky-ved-twin-villas",
+      "title": "Luckky Ved Twin Villas",
+      "subtitle": "Two homes in one classical composition",
+      "category": "Architectural Design",
+      "categories": [
+        "Architectural Design"
+      ],
+      "location": "Indore",
+      "year": "",
+      "description": "Twin villas for Mr. Luckky Ved in Indore, designed as a single symmetrical facade with columns, cornices and balustrades, set in a landscaped garden. Ivory limestone carries from the facade to the garden: a lit entrance lawn, a planted side walk and a pool with a stone cascade wall, while the master bedroom keeps the same classical calm. Site photographs from 2025 show the structure up, with cornices and balustrades in place and brickwork and scaffolding still on the second villa.",
+      "image": "/media/projects/luckky-ved-twin-villas/site-progress-01.jpg",
+      "featured": false,
+      "status": "construction",
+      "groups": [
+        {
+          "id": "design",
+          "label": "Design",
+          "images": [
+            "/media/projects/luckky-ved-twin-villas/design-01.jpg",
+            "/media/projects/luckky-ved-twin-villas/design-02.jpg",
+            "/media/projects/luckky-ved-twin-villas/design-03.jpg",
+            "/media/projects/luckky-ved-twin-villas/design-04.jpg",
+            "/media/projects/luckky-ved-twin-villas/design-05.jpg",
+            "/media/projects/luckky-ved-twin-villas/design-06.jpg"
+          ]
+        },
+        {
+          "id": "site-progress",
+          "label": "Site Progress",
+          "images": [
+            "/media/projects/luckky-ved-twin-villas/site-progress-01.jpg",
+            "/media/projects/luckky-ved-twin-villas/site-progress-02.jpg",
+            "/media/projects/luckky-ved-twin-villas/site-progress-03.jpg",
+            "/media/projects/luckky-ved-twin-villas/site-progress-04.jpg",
+            "/media/projects/luckky-ved-twin-villas/site-progress-05.jpg",
+            "/media/projects/luckky-ved-twin-villas/site-progress-06.jpg",
+            "/media/projects/luckky-ved-twin-villas/site-progress-07.jpg"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "badjatiya-residence",
+      "title": "Badjatiya Residence",
+      "subtitle": "Travertine arches, walnut doors and bronze",
+      "category": "Architectural Design",
+      "categories": [
+        "Architectural Design"
+      ],
+      "location": "Indore",
+      "year": "",
+      "description": "The Badjatiya Residence is a two-storey villa in Indore with quarter-circle arches at both ends and deep recessed glazing behind a glass balcony. It is clad in honed ivory travertine with slim bronze frames, fluted walnut doors and walnut louvres, set on a dark basalt plinth.",
+      "image": "/media/projects/badjatiya-residence/exterior-01.jpg",
+      "featured": false,
+      "status": "concept",
+      "groups": [
+        {
+          "id": "exterior",
+          "label": "Exterior",
+          "images": [
+            "/media/projects/badjatiya-residence/exterior-01.jpg",
+            "/media/projects/badjatiya-residence/exterior-02.jpg",
+            "/media/projects/badjatiya-residence/exterior-03.jpg",
+            "/media/projects/badjatiya-residence/exterior-04.jpg",
+            "/media/projects/badjatiya-residence/exterior-05.jpg",
+            "/media/projects/badjatiya-residence/exterior-06.jpg",
+            "/media/projects/badjatiya-residence/exterior-07.jpg"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "charchit-marriage-resort",
+      "title": "Charchit Marriage Resort",
+      "subtitle": "Sandstone arcades, lawns and a glass bridge",
+      "category": "Architectural Design",
+      "categories": [
+        "Architectural Design"
+      ],
+      "location": "",
+      "year": "",
+      "description": "A concept for Mr. Charchit's marriage resort: sandstone wings of arched arcades around a central lawn, with a glass bridge crossing the green between them. The plan gathers an arrival forecourt, an amphitheatre and wedding pavilion, sandstone arcades and courtyard gardens within a forest edge.",
+      "image": "/media/projects/charchit-marriage-resort/exterior-01.jpg",
+      "featured": false,
+      "status": "concept",
+      "groups": [
+        {
+          "id": "exterior",
+          "label": "Exterior",
+          "images": [
+            "/media/projects/charchit-marriage-resort/exterior-01.jpg",
+            "/media/projects/charchit-marriage-resort/exterior-02.jpg",
+            "/media/projects/charchit-marriage-resort/exterior-03.jpg",
+            "/media/projects/charchit-marriage-resort/exterior-04.jpg",
+            "/media/projects/charchit-marriage-resort/exterior-05.jpg",
+            "/media/projects/charchit-marriage-resort/exterior-06.jpg",
+            "/media/projects/charchit-marriage-resort/exterior-07.jpg"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "naveen-singh-residence",
+      "title": "Naveen Singh Residence",
+      "subtitle": "Three storeys on a 20' x 50' plot",
+      "category": "Architectural Design",
+      "categories": [
+        "Architectural Design"
+      ],
+      "location": "Indore",
+      "year": "",
+      "description": "The Naveen Singh Residence shows how much a narrow 20' x 50' plot in Indore can hold. Concrete, timber and white plaster are layered over three storeys, with deep openings and planted edges facing the street.",
+      "image": "/media/projects/naveen-singh-residence/exterior-01.jpg",
+      "featured": false,
+      "status": "concept",
+      "groups": [
+        {
+          "id": "exterior",
+          "label": "Exterior",
+          "images": [
+            "/media/projects/naveen-singh-residence/exterior-01.jpg",
+            "/media/projects/naveen-singh-residence/exterior-02.jpg",
+            "/media/projects/naveen-singh-residence/exterior-03.jpg",
+            "/media/projects/naveen-singh-residence/exterior-04.jpg",
+            "/media/projects/naveen-singh-residence/exterior-05.jpg"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "residence-at-emaar",
+      "title": "Residence at Emaar",
+      "subtitle": "A private family home in limestone, bronze and walnut",
+      "category": "Architectural Design",
+      "categories": [
+        "Architectural Design"
+      ],
+      "location": "Emaar, Indore",
+      "year": "",
+      "description": "A private family residence in Emaar, Indore: four levels over a stilt floor, arranged around a deep balcony bay framed in brushed bronze. Warm grey limestone, walnut-lined balconies, ivory plaster and a bronze jaali give it a calm finish.",
+      "image": "/media/projects/residence-at-emaar/exterior-01.jpg",
+      "featured": false,
+      "status": "concept",
+      "groups": [
+        {
+          "id": "exterior",
+          "label": "Exterior",
+          "images": [
+            "/media/projects/residence-at-emaar/exterior-01.jpg",
+            "/media/projects/residence-at-emaar/exterior-02.jpg",
+            "/media/projects/residence-at-emaar/exterior-03.jpg",
+            "/media/projects/residence-at-emaar/exterior-04.jpg",
+            "/media/projects/residence-at-emaar/exterior-05.jpg",
+            "/media/projects/residence-at-emaar/exterior-06.jpg"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "blue-lotus-entrance-gate",
+      "title": "Blue Lotus Entrance Gate",
+      "subtitle": "A timber lotus canopy for a banquet entrance",
+      "category": "Architectural Design",
+      "categories": [
+        "Architectural Design"
+      ],
+      "location": "Indore",
+      "year": "",
+      "description": "Blue Lotus is a banquet entrance in Indore. Timber branching columns open into navy petal canopies over the arrival court, with a crystal chandelier at its heart and a mosaic floor below. Daylight falls through the open sides onto the petals, the timber ribs and a wall of small water cascades.",
+      "image": "/media/projects/blue-lotus-entrance-gate/entrance-canopy-01.jpg",
+      "featured": false,
+      "status": "concept",
+      "groups": [
+        {
+          "id": "entrance-canopy",
+          "label": "Entrance Canopy",
+          "images": [
+            "/media/projects/blue-lotus-entrance-gate/entrance-canopy-01.jpg",
+            "/media/projects/blue-lotus-entrance-gate/entrance-canopy-02.jpg",
+            "/media/projects/blue-lotus-entrance-gate/entrance-canopy-03.jpg",
+            "/media/projects/blue-lotus-entrance-gate/entrance-canopy-04.jpg",
+            "/media/projects/blue-lotus-entrance-gate/entrance-canopy-05.jpg"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "kabra-memorial-public-school",
+      "title": "Kabra Memorial Public School",
+      "subtitle": "A school campus in Gadarwara: buildings, master plan and gardens",
+      "category": "Architectural Design",
+      "categories": [
+        "Architectural Design",
+        "Landscape Design"
+      ],
+      "location": "Gadarwara, Dist. Narsinghpur, Madhya Pradesh",
+      "year": "",
+      "description": "Master planning of the entire campus, architectural design of the school and hostel buildings, and landscape design for the gardens and sports areas of Kabra Memorial Public School, Gadarwara. The main two-storey block curves around a large circle on its roof, with continuous white rounded bands wrapping the windows and the entrance over brick and olive plaster, and a circular amphitheatre garden beside the entrance court. In the solar-system garden, elliptical orbit paths, fibreglass planet spheres on low plinths and a raised sun let children learn the solar system by walking it. The school is built; project architect: Ar. Amit Sethi.",
+      "image": "/media/projects/kabra-memorial-public-school/campus-and-gardens-01.jpg",
+      "featured": false,
+      "status": "completed",
+      "groups": [
+        {
+          "id": "campus-and-gardens",
+          "label": "Campus and Gardens",
+          "images": [
+            "/media/projects/kabra-memorial-public-school/campus-and-gardens-01.jpg",
+            "/media/projects/kabra-memorial-public-school/campus-and-gardens-02.jpg",
+            "/media/projects/kabra-memorial-public-school/campus-and-gardens-03.jpg",
+            "/media/projects/kabra-memorial-public-school/campus-and-gardens-04.jpg"
+          ]
+        },
+        {
+          "id": "entrance-and-driveway",
+          "label": "Entrance and Driveway",
+          "images": [
+            "/media/projects/kabra-memorial-public-school/entrance-and-driveway-01.jpg",
+            "/media/projects/kabra-memorial-public-school/entrance-and-driveway-02.jpg"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "residence-of-mr-hemant-sharma",
+      "title": "Residence of Mr. Hemant Sharma",
+      "subtitle": "An elevation renewal and a full set of interiors",
+      "category": "Architectural Design",
+      "categories": [
+        "Architectural Design",
+        "Interior Design"
+      ],
+      "location": "",
+      "year": "",
+      "description": "An elevation renewal that gives an existing house a new, contemporary front: a white angled frame and slanted piers, dark charcoal stone cladding, teak-brown timber soffits and box planters, glass railings and a white geometric jaali for shade and privacy. Inside, one palette of grey stone, warm timber and soft cream runs through a double-height living room with a floating stair, a lounge corner, a drawing room framed by a perforated screen, a timber-and-stone kitchen, a quiet bedroom and a wall of creepers.",
+      "image": "/media/projects/residence-of-mr-hemant-sharma/interiors-01.jpg",
+      "featured": false,
+      "status": "concept",
+      "groups": [
+        {
+          "id": "exterior",
+          "label": "Exterior",
+          "images": [
+            "/media/projects/residence-of-mr-hemant-sharma/exterior-01.jpg",
+            "/media/projects/residence-of-mr-hemant-sharma/exterior-02.jpg",
+            "/media/projects/residence-of-mr-hemant-sharma/exterior-03.jpg",
+            "/media/projects/residence-of-mr-hemant-sharma/exterior-04.jpg",
+            "/media/projects/residence-of-mr-hemant-sharma/exterior-05.jpg",
+            "/media/projects/residence-of-mr-hemant-sharma/exterior-06.jpg"
+          ]
+        },
+        {
+          "id": "interiors",
+          "label": "Interiors",
+          "images": [
+            "/media/projects/residence-of-mr-hemant-sharma/interiors-01.jpg",
+            "/media/projects/residence-of-mr-hemant-sharma/interiors-02.jpg",
+            "/media/projects/residence-of-mr-hemant-sharma/interiors-03.jpg",
+            "/media/projects/residence-of-mr-hemant-sharma/interiors-04.jpg",
+            "/media/projects/residence-of-mr-hemant-sharma/interiors-05.jpg",
+            "/media/projects/residence-of-mr-hemant-sharma/interiors-06.jpg",
+            "/media/projects/residence-of-mr-hemant-sharma/interiors-07.jpg"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "nikhil-restaurant",
+      "title": "Nikhil Restaurant",
+      "subtitle": "An open-air garden restaurant under a steel-truss canopy",
+      "category": "Architectural Design",
+      "categories": [
+        "Architectural Design",
+        "Landscape Design"
+      ],
+      "location": "",
+      "year": "",
+      "description": "A design for an open-air restaurant that sets rows of timber tables across a lawn with stone paths between them. The busier life of the place gathers under one long steel-truss canopy: a lounge, an air-hockey and foosball corner, a counter, and a ceiling of teal, terracotta and white panels strung with bulbs. Along its edge run a paved dining terrace and a sand court with a swing and cube seats for children.",
+      "image": "/media/projects/nikhil-restaurant/lawn-and-canopy-01.jpg",
+      "featured": false,
+      "status": "concept",
+      "groups": [
+        {
+          "id": "lawn-and-canopy",
+          "label": "Lawn and Canopy",
+          "images": [
+            "/media/projects/nikhil-restaurant/lawn-and-canopy-01.jpg",
+            "/media/projects/nikhil-restaurant/lawn-and-canopy-02.jpg",
+            "/media/projects/nikhil-restaurant/lawn-and-canopy-03.jpg",
+            "/media/projects/nikhil-restaurant/lawn-and-canopy-04.jpg",
+            "/media/projects/nikhil-restaurant/lawn-and-canopy-05.jpg"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "navaidhyum-commercial-block",
+      "title": "Navaidhyum Commercial Block",
+      "subtitle": "Shops on the street, glazed floors above",
+      "category": "Architectural Design",
+      "categories": [
+        "Architectural Design"
+      ],
+      "location": "",
+      "year": "",
+      "description": "A three-storey commercial block. At street level, a row of shops sits behind slim white columns and a stepped plinth. Above, two glazed floors are held in an off-white frame, with warm timber battens and grey cladding between the piers.",
+      "image": "/media/projects/navaidhyum-commercial-block/exterior-01.jpg",
+      "featured": false,
+      "status": "concept",
+      "groups": [
+        {
+          "id": "exterior",
+          "label": "Exterior",
+          "images": [
+            "/media/projects/navaidhyum-commercial-block/exterior-01.jpg",
+            "/media/projects/navaidhyum-commercial-block/exterior-02.jpg",
+            "/media/projects/navaidhyum-commercial-block/exterior-03.jpg"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "twin-houses-under-a-butterfly-roof",
+      "title": "Twin Houses Under a Butterfly Roof",
+      "subtitle": "Two mirrored houses sharing one V-shaped roof",
+      "category": "Architectural Design",
+      "categories": [
+        "Architectural Design"
+      ],
+      "location": "",
+      "year": "",
+      "description": "A design for a pair of mirrored houses on a colony street. Each house sits inside a tilted, timber-clad frame, and the two roofs slope apart into one V, planted along their edges. A slanted canopy fin shades each balcony, and a white concrete jali screens each entrance from the street.",
+      "image": "/media/projects/twin-houses-under-a-butterfly-roof/exterior-01.jpg",
+      "featured": false,
+      "status": "concept",
+      "groups": [
+        {
+          "id": "exterior",
+          "label": "Exterior",
+          "images": [
+            "/media/projects/twin-houses-under-a-butterfly-roof/exterior-01.jpg",
+            "/media/projects/twin-houses-under-a-butterfly-roof/exterior-02.jpg",
+            "/media/projects/twin-houses-under-a-butterfly-roof/exterior-03.jpg",
+            "/media/projects/twin-houses-under-a-butterfly-roof/exterior-04.jpg",
+            "/media/projects/twin-houses-under-a-butterfly-roof/exterior-05.jpg"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "the-corner-house-at-sitaram-park",
+      "title": "The Corner House at Sitaram Park",
+      "subtitle": "One white frame, turned around a corner",
+      "category": "Architectural Design",
+      "categories": [
+        "Architectural Design"
+      ],
+      "location": "",
+      "year": "",
+      "description": "A family home on a corner plot. A deep off-white frame wraps both street faces and holds two balconies with timber-batten parapets, brown jaali panels and a dark, tile-clad stair tower on the side. Lower down, a grey wing with white fins and a white jaali screen keep the ground floor private from the street.",
+      "image": "/media/projects/the-corner-house-at-sitaram-park/exterior-01.jpg",
+      "featured": false,
+      "status": "concept",
+      "groups": [
+        {
+          "id": "exterior",
+          "label": "Exterior",
+          "images": [
+            "/media/projects/the-corner-house-at-sitaram-park/exterior-01.jpg",
+            "/media/projects/the-corner-house-at-sitaram-park/exterior-02.jpg",
+            "/media/projects/the-corner-house-at-sitaram-park/exterior-03.jpg",
+            "/media/projects/the-corner-house-at-sitaram-park/exterior-04.jpg"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "rk-gurukul-pre-school",
+      "title": "RK Gurukul Pre-School",
+      "subtitle": "A completed pre-school building with playful interiors",
+      "category": "Architectural Design",
+      "categories": [
+        "Architectural Design",
+        "Interior Design"
+      ],
+      "location": "",
+      "year": "",
+      "description": "A completed pre-school building, open for its youngest students. The interior design for the lobby, reception and classroom corridor brings a waiting lounge under a ceiling of pastel panels, arched wall panels with cut-out cars, a front desk of arches in primary colours, a wall of coloured dots, striped ceiling bands, brick door surrounds and round windows on the classroom doors. The interior views are design visualisations.",
+      "image": "/media/projects/rk-gurukul-pre-school/interiors-01.jpg",
+      "featured": false,
+      "status": "completed",
+      "groups": [
+        {
+          "id": "the-building",
+          "label": "The Building",
+          "images": [
+            "/media/projects/rk-gurukul-pre-school/the-building-01.jpg"
+          ]
+        },
+        {
+          "id": "interiors",
+          "label": "Interiors",
+          "images": [
+            "/media/projects/rk-gurukul-pre-school/interiors-01.jpg",
+            "/media/projects/rk-gurukul-pre-school/interiors-02.jpg",
+            "/media/projects/rk-gurukul-pre-school/interiors-03.jpg"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "sankhla-ji-factory",
+      "title": "Sankhla Ji Factory",
+      "subtitle": "A factory front of timber louvres and a corner loading bay",
+      "category": "Architectural Design",
+      "categories": [
+        "Architectural Design"
+      ],
+      "location": "",
+      "year": "",
+      "description": "A facade for the front block of a factory: timber louvres in offset bands with strips of glazing between them, a slim steel frame standing clear of the top and one side, and a double-height loading bay cut into the corner so trucks can back right in. This is one of three facade options prepared for the project.",
+      "image": "/media/projects/sankhla-ji-factory/option-a-01.jpg",
+      "featured": false,
+      "status": "concept",
+      "groups": [
+        {
+          "id": "option-a",
+          "label": "Option A",
+          "images": [
+            "/media/projects/sankhla-ji-factory/option-a-01.jpg",
+            "/media/projects/sankhla-ji-factory/option-a-02.jpg",
+            "/media/projects/sankhla-ji-factory/option-a-03.jpg"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "the-timber-frame-house",
+      "title": "The Timber Frame House",
+      "subtitle": "A four-storey corner house wrapped in a timber frame",
+      "category": "Architectural Design",
+      "categories": [
+        "Architectural Design"
+      ],
+      "location": "",
+      "year": "",
+      "description": "A design for a four-storey home on a corner plot. A tall timber frame wraps one side from the porch to the roof, and two stone-faced balconies step out beneath it, with glass railings and timber soffits. Charcoal brick, sage-green panels and grey stone keep the rest of the palette quiet, planters line the boundary wall, and roof terraces with planters read as part of the house from above.",
+      "image": "/media/projects/the-timber-frame-house/exterior-01.jpg",
+      "featured": false,
+      "status": "concept",
+      "groups": [
+        {
+          "id": "exterior",
+          "label": "Exterior",
+          "images": [
+            "/media/projects/the-timber-frame-house/exterior-01.jpg",
+            "/media/projects/the-timber-frame-house/exterior-02.jpg",
+            "/media/projects/the-timber-frame-house/exterior-03.jpg",
+            "/media/projects/the-timber-frame-house/exterior-04.jpg",
+            "/media/projects/the-timber-frame-house/exterior-05.jpg",
+            "/media/projects/the-timber-frame-house/exterior-06.jpg"
+          ]
+        },
+        {
+          "id": "night-and-monsoon",
+          "label": "Night and Monsoon",
+          "images": [
+            "/media/projects/the-timber-frame-house/night-and-monsoon-01.jpg",
+            "/media/projects/the-timber-frame-house/night-and-monsoon-02.jpg"
+          ]
+        },
+        {
+          "id": "drawing",
+          "label": "Drawing",
+          "images": [
+            "/media/projects/the-timber-frame-house/drawing-01.jpg"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "dikshitas-room",
+      "title": "Dikshita's Room",
+      "subtitle": "A white wave ceiling over a terracotta wall",
+      "category": "Interior Design",
+      "categories": [
+        "Interior Design"
+      ],
+      "location": "",
+      "year": "",
+      "description": "A teenage girl's bedroom that pairs warm terracotta with soft grey under a white wave ceiling. A slatted panel wall carries three round leather discs as a headboard and a round mirror over a floating dressing shelf, with a leather pouffe, a tall open bookcase and a single brass pendant over the bedside table. Across from the bed, the terracotta wall holds a console and an arched bookcase.",
+      "image": "/media/projects/dikshitas-room/the-bedroom-03.jpg",
+      "featured": false,
+      "status": "concept",
+      "groups": [
+        {
+          "id": "the-bedroom",
+          "label": "The Bedroom",
+          "images": [
+            "/media/projects/dikshitas-room/the-bedroom-01.jpg",
+            "/media/projects/dikshitas-room/the-bedroom-02.jpg",
+            "/media/projects/dikshitas-room/the-bedroom-03.jpg",
+            "/media/projects/dikshitas-room/the-bedroom-04.jpg",
+            "/media/projects/dikshitas-room/the-bedroom-05.jpg",
+            "/media/projects/dikshitas-room/the-bedroom-06.jpg",
+            "/media/projects/dikshitas-room/the-bedroom-07.jpg"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "kritikas-room",
+      "title": "Kritika's Room",
+      "subtitle": "Oak, black glass and two globes of light",
+      "category": "Interior Design",
+      "categories": [
+        "Interior Design"
+      ],
+      "location": "",
+      "year": "",
+      "description": "A bedroom designed around one wall of alternating oak and black glass panels that hide a door behind a curved black inlay, with double globe pendants hanging on long cords on either side of the bed. By the window, a cushioned window seat sits between tall open shelves, next to a study desk and a curved chair.",
+      "image": "/media/projects/kritikas-room/the-bedroom-01.jpg",
+      "featured": false,
+      "status": "concept",
+      "groups": [
+        {
+          "id": "the-bedroom",
+          "label": "The Bedroom",
+          "images": [
+            "/media/projects/kritikas-room/the-bedroom-01.jpg",
+            "/media/projects/kritikas-room/the-bedroom-02.jpg",
+            "/media/projects/kritikas-room/the-bedroom-03.jpg",
+            "/media/projects/kritikas-room/the-bedroom-04.jpg",
+            "/media/projects/kritikas-room/the-bedroom-05.jpg",
+            "/media/projects/kritikas-room/the-bedroom-06.jpg"
           ]
         }
       ]
@@ -558,6 +1538,86 @@
       "content": "*This article first appeared in Hindi in Dainik Sadbhavana Pati on 8 February 2026, under the headline \"मेरे घर की उम्र क्या होगी? मेरा परिवार कब तक इस आशियाने में रह सकेगा?\" It is reproduced here in English for readers of our journal.*\n\nThere is a question that has sat in the mind of human society for centuries, and that almost every person who builds asks their architect sooner or later:\n\n**How long will my house last? How long will my family be able to live in this home?**\n\n![The article as published in Dainik Sadbhavana Pati, Indore, 8 February 2026](/media/news/ghar-umra-clipping.jpg =789x993)\n\nIf an architect answers from a purely scientific standpoint, the answer is arithmetic. The house's life is the collective average life of the basic materials that go into it — sand, cement, steel, stone, timber. Under the Indian standards that govern present-day construction, that working life is generally taken as around **fifty years**. Most construction is costed and specified on that basis. Call it the building's **scientific age**.\n\nIn the strict engineering sense, a house protects us from sun, heat, rain, cold, storm and sometimes earthquake. The span of time that can pass safely under that protection is, by the conventions of civil engineering, the building's estimated life.\n\nBut on the strength of an architect's experience, I would say that any house can be measured on two further scales. One is practical. The other is emotional.\n\n## The practical age\n\nMany things decide how long a house remains the right house, and almost none of them are structural.\n\n![Reinforced concrete columns and plinth masonry — the part of a house whose life is measured in decades](/media/blog/photos/how-long-will-your-house-live-1.jpg =1400x788)\n\nMembers of a family reduce or increase. The definitions of relationships change. The harmony of the social fabric shifts. Economic equations turn out to be far less stable than concrete. A house's scientific life may be entirely intact and we may still be compelled to leave it or change it, because **life is not a slave to permanent equations.**\n\nI have seen houses grow larger when the children moved out, and I have seen the same houses grow smaller as members were added. I have watched houses swept away in economic storms. I have also seen houses quietly retire even as the family's prosperity was still being nurtured.\n\nSometimes it is a new generation's new way of seeing that serves notice on the practical age. Sometimes it is simply a change in relationships that brings a house down. When the age is complete, the fort falls — whether that age was scientific or practical.\n\n## The emotional age\n\nNow the third scale, and the one I want to dwell on.\n\nWhat is the emotional age of a house built of lifeless stone?\n\nA house is born emotionally long before its foundation is laid — in imagination, in the mind of the person and the circumstances that will make it. After it is built, everything good and bad that happens under its roof accrues to that emotional age.\n\nThere is the laughter that spreads through it. The warmth of relationships that travels from the courtyard to the kitchen. The intimacy that shows from the balcony to the bedroom. The faith that lives from the puja room to the safe. All of these events together give a house its emotional picture. Perhaps that is the fundamental purpose of building a house, and the true meaning of *home*.\n\n**The emotional age of a house can go on delighting several generations.**\n\n![The full column as it appeared in the newspaper](/media/news/ghar-clipping-right.jpg =481x993)\n\nI have seen many houses still alive in the mind — even after they had become ruins. I have seen everything from old havelis to small chawls still standing in memory. I have seen elders cherished even amid rubble. Even now, some buildings seem to be celebrating the fact that their emotional age is not yet complete. I have seen crumbling minarets held up on pillars of feeling. I have seen houses with weakened foundations that still appear to be defending their walls out of sheer courage.\n\nAnd I have seen generation after generation keep faith with such houses — just as I have seen some unfinished houses scatter before they were ever built.\n\n> Needs give birth to a house, and then the house fulfils needs. That is the truth of it. If a house cannot meet its needs, then however much of its scientific life remains, it is of no further use.\n\n## What this means for anyone building\n\nI am not offering this as poetry in place of engineering. Both matter, and the engineering is not optional.\n\n![A finished stair hall in a home now lived in, where the emotional age begins](/media/blog/photos/how-long-will-your-house-live-2.jpg =1400x788)\n\nBut if you are building, it is worth knowing which of the three ages your decisions are actually serving.\n\nSpecifying better concrete cover and curing properly extends the **scientific** age — and it is worth doing, because a structure that decays early takes every other decision down with it.\n\nDesigning so a ground-floor room can become a bedroom when someone can no longer manage stairs, or so a floor can be separated and let, extends the **practical** age. This is the one most often neglected, and it costs almost nothing at the drawing stage.\n\nGetting the light right in the room where the family actually gathers, giving the courtyard enough shade to sit in, making the threshold generous enough that people stop and talk in it — that is what extends the **emotional** age. And that age is the one that determines whether the house is kept.\n\n## In closing\n\nAs an architect, what I want to say is this: a house should always be made from a balanced combination of scientific, practical and emotional material. That balance is what turns construction into a home.\n\nPerhaps that balance is the *prana pratishtha* of a house — the installation of its life — which every architect wishes to perform, and does.\n\n![Money can buy stone and iron, but only love and trust can hold the roof up](/media/news/ghar-final-verdict.jpg =795x855)\n\nStone, iron and timber can be assembled with money. But until love, faith and relationships come into being, a home does not come into being.\n\nIt is in the developing of that understanding that a real architect is made.",
       "status": "published",
       "updatedAt": "2026-07-31T12:00:00Z"
+    },
+    {
+      "id": "b-news-ips-academy",
+      "title": "Back Where It Began: Ar. Prakriti Sethi, Guest of Honour at IPS Academy's COSA 2026–27 Investiture",
+      "slug": "prakriti-sethi-guest-of-honour-ips-academy",
+      "category": "Industry News",
+      "author": "Ar. Prakriti Sethi",
+      "excerpt": "Our Co-Founder returned to the School of Architecture, IPS Academy, Indore, where she studied in its very first B.Arch batch, as Guest of Honour at Aarambh, the investiture of the new student council.",
+      "seoTitle": "Ar. Prakriti Sethi, Guest of Honour at IPS Academy COSA 2026–27 | ArchiDesignSolutions",
+      "seoDescription": "Ar. Prakriti Sethi, Co-Founder of ArchiDesign Solutions and a member of the first B.Arch batch at the School of Architecture, IPS Academy, Indore, was Guest of Honour at the COSA 2026–27 investiture.",
+      "seoKeywords": "Prakriti Sethi, IPS Academy, School of Architecture Indore, COSA 2026-27, Aarambh, architecture students Indore, town planner Indore, ArchiDesign Solutions",
+      "createdAt": "2026-10-10T10:00:00Z",
+      "status": "published",
+      "updatedAt": "2026-10-10T10:00:00Z",
+      "content": "Some invitations carry more weight than others. Our Co-Founder and Design Principal, Ar. Prakriti Sethi, was invited as Guest of Honour at **Aarambh**, the investiture ceremony of the new student council, **COSA 2026–27**, at the School of Architecture, IPS Academy, Indore.\n\nFor her it was a return to familiar ground. She was a member of the school's very first B.Arch batch, and she later taught there for seven years.\n\n## A school she has known since its first batch\n\nThe profile the school put on screen that evening traced a path many of the students in the hall are only beginning. After graduating with that first batch and spending seven years on the school's faculty, she worked as a Senior Architect at Della Technica, Mumbai, on high-rise and large-scale projects. She now practises independently across architecture, interiors, master planning and township development.\n\nAcross more than two decades of professional experience, her work has reached beyond individual buildings into urban planning, infrastructure, sustainability and civic development. She is involved in the Indore Utthan Abhiyan's work on the city's development, and she serves as Secretary of the Indore Regional Centre of the Institute of Town Planners, India (ITPI).\n\n## Aarambh: the evening\n\n*Aarambh* means \"beginning\", and the evening was built around one: a new council taking charge of student life at the school for the year ahead.\n\n![The ceremony opens with the lighting of the lamp](/media/news/prakriti-sethi-guest-of-honour-ips-academy-1.jpg =1400x788)\n\nThe ceremony opened with the lighting of the lamp. The incoming office-bearers were then introduced one by one on the screen behind the stage, each with a short note on what their role asks of them.\n\n![Ar. Prakriti Sethi addresses the students, with her profile on the screen behind her](/media/news/prakriti-sethi-guest-of-honour-ips-academy-2.jpg =1400x788)\n\nPrakriti addressed the students who were stepping into those roles, and she was felicitated at the ceremony.\n\n![Faculty and guests on stage with members of the new council as each office-bearer is introduced](/media/news/prakriti-sethi-guest-of-honour-ips-academy-3.jpg =1400x788)\n\nThe evening closed with the whole council on stage with faculty and guests under the COSA 2026–27 banner.\n\n![The COSA 2026–27 council with faculty and guests at the close of Aarambh](/media/news/prakriti-sethi-guest-of-honour-ips-academy-4.jpg =1400x788)\n\n## Why a student council matters in an architecture school\n\nArchitecture is rarely a solo act. A building passes through clients, consultants, contractors, authorities and the people who will finally live in it, and much of an architect's working life goes into holding those voices together long enough to make something good.\n\nA student council is often the first place a future architect practises that. Running events on a budget, speaking for a batch, and carrying an idea from a meeting to the day it happens are small versions of the work that comes later. That is why we were glad to see the school mark the start of the council's year with a ceremony of this weight.\n\n## Why practitioners go back to the classroom\n\nPrakriti's seven years on the school's faculty sit in the middle of her career, between that first batch and the decades of practice that followed. It is a pattern many architects will recognise. Teaching forces you to explain why a decision is right, not just to make it, and practice then tests every explanation against a client, a budget and a site.\n\nThe traffic runs the other way too. Students bring questions that working architects have stopped asking, about who a building is really for, about what a city could be rather than what the rules currently allow. A practitioner who spends an evening in a hall full of them goes back to the office with some of those questions.\n\nThat exchange is a large part of what makes a school of architecture more than a place to learn drawing and construction. It connects the students to the profession they are about to join, and it reminds the profession of the reasons most of us joined it.\n\n## Our thanks\n\nOur thanks to the School of Architecture, IPS Academy, for the invitation and the warm welcome, and our best wishes to every member of COSA 2026–27 for the year ahead.\n\nPrakriti's work on how Indore grows was also the subject of a recent Dainik Bhaskar feature. You can read about it in [Twenty-five years of planning Indore](/blog/prakriti-sethi-dainik-bhaskar-people-of-indore).",
+      "image": "/media/news/prakriti-sethi-guest-of-honour-ips-academy-cover.jpg"
+    },
+    {
+      "id": "b-news-bhaskar-profile",
+      "title": "Twenty-Five Years of Planning Indore: Ar. Prakriti Sethi in Dainik Bhaskar's 'People of Indore'",
+      "slug": "prakriti-sethi-dainik-bhaskar-people-of-indore",
+      "category": "Urban Planning",
+      "author": "Ar. Prakriti Sethi",
+      "excerpt": "Dainik Bhaskar profiled our Co-Founder in its 'People of Indore' series: twenty-five years of planning the city, more than 200 colonies, a fairer deal for landowners under TDR, and one principle for development.",
+      "seoTitle": "Prakriti Sethi in Dainik Bhaskar: 25 Years of Planning Indore | ArchiDesignSolutions",
+      "seoDescription": "Dainik Bhaskar's People of Indore feature on town planner Ar. Prakriti Sethi: 25 years of city planning, 200+ colonies, TDR suggestions for landowners, and the Palm Springs project in Bhopal.",
+      "seoKeywords": "Prakriti Sethi, Dainik Bhaskar, People of Indore, town planner Indore, TDR Indore, TOD policy, land development rules Madhya Pradesh, sustainable development, Palm Springs Bhopal, ArchiDesign Solutions",
+      "createdAt": "2026-09-20T10:00:00Z",
+      "status": "published",
+      "updatedAt": "2026-09-20T10:00:00Z",
+      "content": "On 20 September 2026, the Indore City Bhaskar edition of Dainik Bhaskar ran a \"People of Indore\" feature on our Co-Founder and Design Principal, Ar. Prakriti Sethi. The headline read **\"25 साल से शहर की प्लानिंग पर किया काम, विकास के साथ पर्यावरण बचाने पर भी जोर\"**: *twenty-five years of work on planning the city, with an emphasis on protecting the environment alongside development.*\n\nThe piece is short, but it covers the three things that run through her work: how a city grows, how that growth treats the people whose land it needs, and how it treats the land itself. This is our English account of it.\n\n![Dainik Bhaskar, Indore City Bhaskar, 20 September 2026: the People of Indore feature on Ar. Prakriti Sethi](/media/news/prakriti-sethi-dainik-bhaskar-people-of-indore-1.jpg =1080x846)\n\n## Twenty-five years, more than 200 colonies\n\nThe paper opens with the questions she has worked on for a quarter of a century. How should the city grow? How should its new colonies and roads be laid out? And how can the environment stay protected while all of that happens?\n\nShe works as an architect, a town planner and a private consultant, and she also puts suggestions to the government on planning questions. By the paper's count, she has so far planned more than 200 colonies in Indore.\n\nThat number is worth pausing on. A colony layout decides where roads run and how wide they are, where the open space sits, and how plots meet the street. It shapes daily life for the families who live there long after the drawings are forgotten.\n\n## A fairer deal for landowners under TDR\n\nThe feature gives the most space to her suggestions to the government on **TOD** (transit-oriented development) and **TDR** (transferable development rights) policy.\n\nA city often needs private land for a new road or another public work. TDR is one way it compensates the owner: instead of cash alone, the owner receives a certificate for development rights that can be used elsewhere or sold to someone who can use them. In practice, its value depends on how easily the owner can obtain the certificate and turn it into money.\n\nHer suggestions address exactly that:\n\n- **TDR should be easy to obtain.** When someone's land is taken for a road or any government work, the benefit of TDR should reach them without difficulty.\n- **The landowner should come first when TDR is sold.** Priority in selling the TDR certificate would let owners recover the value of their land without hardship.\n\nShe also spent close to two months studying the old land development rules. Wherever she found shortcomings, she set out suggestions to remove them, and she submitted the result to the government as a document of 15 to 25 pages.\n\n## Designing so that nature is not harmed\n\nA sidebar in the feature turns to her design work. Its headline, \"प्रकृति को नुकसान न पहुंचे, इसी सोच से डिजाइन\", means designing with one thought: that nature should not be harmed. In Hindi, *prakriti* also means nature.\n\nThe paper describes sustainable development as a particular focus of hers. Its example is our **Palm Springs** project on the riverside in Bhopal's Ratibad–Neelbad area. There, care was taken to protect the trees, the plants and the natural ground. Some of the units were built on stilts above the ground, so that the construction placed less pressure on the land beneath.\n\nYou can see the project in our [projects portfolio](/projects).\n\nThe feature closes on the belief behind that approach, which we translate here:\n\n> Development is necessary. But the better kind of development is the one that disturbs nature as little as possible.\n\n## Why this matters to anyone who builds\n\nMost people meet planning only at its edges: a plan approval, a road widening, a notice that part of a plot is needed for a public purpose. Those moments feel administrative, but they decide what a plot is worth and what can be built on it. They also decide how fairly the city shares the cost of its own growth.\n\nThat is the thread through this feature. Good planning lays out the colony, and it makes sure the people who give up land for the public good are not left out of pocket. Good design builds what is needed, and it leaves the trees standing where it can.\n\nPrakriti was also Guest of Honour at the student council investiture of the school where she studied. Read about it in [Back where it began](/blog/prakriti-sethi-guest-of-honour-ips-academy).\n\n*Source: Dainik Bhaskar, Indore City Bhaskar, 20 September 2026, \"People of Indore\". Translation from the Hindi is ours.*",
+      "image": "/media/news/prakriti-sethi-dainik-bhaskar-people-of-indore-cover.jpg"
+    },
+    {
+      "id": "b-news-sketchup-forum",
+      "title": "Two Keynotes at the SketchUp User Experience Forum: Technology in Planning, and AI for Small Studios",
+      "slug": "sketchup-user-experience-forum-keynotes-indore",
+      "category": "Technology",
+      "author": "Ar. Prakriti Sethi",
+      "excerpt": "SketchUp India invited Ar. Prakriti Sethi and Ar. Archit Sethi as keynote speakers at its User Experience Forum at Sayaji, Indore, on 30 July 2025: one talk on technology in town planning, one on practical AI for design studios.",
+      "seoTitle": "SketchUp User Experience Forum Indore: Keynotes on Planning Technology and AI | ArchiDesignSolutions",
+      "seoDescription": "Ar. Prakriti Sethi and Ar. Archit Sethi gave keynotes at the SketchUp User Experience Forum, Sayaji, Indore, 30 July 2025, on technology in urban planning and practical AI for architecture studios.",
+      "seoKeywords": "SketchUp User Experience Forum, SketchUp India, Trimble SketchUp, ARK Infosolutions, AI in architecture, technology in urban planning, Prakriti Sethi, Archit Sethi, Indore architects, ArchiDesign Solutions",
+      "createdAt": "2025-07-30T10:00:00Z",
+      "status": "published",
+      "updatedAt": "2025-07-30T10:00:00Z",
+      "content": "On 30 July 2025, SketchUp India brought architects and designers together at Sayaji, Indore, for its **User Experience Forum**, powered by Trimble SketchUp and ARK Infosolutions. Two keynote speakers on the programme came from our practice: **Ar. Prakriti Sethi** and **Ar. Archit Sethi**.\n\nThey shared the keynote slot from 10:55 to 11:15, and between them they covered two ends of the same question: how should design practices use technology now?\n\n![Ar. Prakriti Sethi delivers her keynote at the SketchUp User Experience Forum, Sayaji, Indore](/media/news/sketchup-user-experience-forum-keynotes-indore-1.jpg =1000x1386)\n\n## Technology in the planning of cities\n\nPrakriti, listed on the agenda as Principal Architect and Town Planner, spoke on the evolving role of technology in urban planning, town planning and the development of cities.\n\nIt is a subject she comes to from practice. Most of her working life has been spent at the scale of colonies, townships and master plans, where a drawing is not one building but the roads, plots, open spaces and services that hundreds of buildings will later depend on. At that scale, the tools a planner uses shape what can be seen, tested and agreed before anything is fixed on the ground.\n\n## Practical AI for design studios\n\nArchit spoke as an AI consultant on the practical use of AI in architecture. His talk walked through working examples, and through how small studios and practices can start exploring AI and build it into their design workflows.\n\n![Ar. Archit Sethi presents his keynote on practical uses of AI in architecture](/media/news/sketchup-user-experience-forum-keynotes-indore-2.jpg =1000x1153)\n\nThat emphasis on small practices was deliberate. Much of the conversation about AI in design is pitched at large firms with dedicated technology teams. Most practices in a city like Indore are a handful of people, and the useful question for them is a modest one: where, in the work we already do, does a new tool save time or improve a decision?\n\n## The rest of the forum\n\nThe morning continued with sessions on the SketchUp ecosystem, what is new in SketchUp 2025, connected construction and scan-to-design, followed by a quiz and a networking lunch. Both of our speakers were felicitated at the forum.\n\n![Ar. Prakriti Sethi is felicitated at the forum](/media/news/sketchup-user-experience-forum-keynotes-indore-3.jpg =1000x1905)\n\n![Ar. Archit Sethi is felicitated at the forum](/media/news/sketchup-user-experience-forum-keynotes-indore-4.jpg =1000x1333)\n\n## Why two talks from one practice fit together\n\nThe two keynotes looked like different subjects, one about cities and one about software. From inside our studio they are closer than they appear.\n\nPlanning has always depended on information: surveys, land records, population figures, traffic counts. The better that information is gathered, shared and read, the better the plan. Design work at the scale of a single building runs on the same principle, only faster: options are drawn, compared, revised and presented, often against a deadline.\n\nIn both cases the value of a new tool is not that it designs for you. It is that it lets you look at more options, check them sooner and explain them more clearly to the people who have to approve, pay for or live with the result. The judgement stays with the architect and the planner.\n\nThat is also why a forum like this one matters. A room full of practitioners comparing how they actually work is worth more than any product announcement, because the most useful ideas tend to come from someone a few steps further along the same road.\n\n![The hall at Sayaji, Indore, during the forum](/media/news/sketchup-user-experience-forum-keynotes-indore-5.jpg =1000x1333)\n\n## Where a small studio might begin\n\nSpeaking for our own practice, rather than summarising the talk, a few principles have held up well for small teams starting out with any new tool, AI included:\n\n- **Start with a task you already do every week.** Repetitive, time-consuming work is where a new tool proves itself fastest, and where it is easiest to tell whether it is actually helping.\n- **Keep a person responsible for every output.** Anything that goes to a client or an authority should be checked by someone who could have done the work without the tool.\n- **Learn it as a team.** A tool that only one person understands becomes a bottleneck. A short demonstration inside the studio spreads it further than any course.\n- **Measure the result honestly.** If something takes longer once checking and correction are counted, drop it and try the next thing.\n\nNone of this is specific to AI. It is how good practices have adopted every tool, from computer drafting to 3D modelling, and SketchUp itself is a reminder of how much a well-chosen tool can change the way a studio thinks and presents.\n\n## Our thanks\n\nOur thanks to SketchUp India and ARK Infosolutions for the invitation, and to the architects and designers who filled the hall.",
+      "image": "/media/news/sketchup-user-experience-forum-keynotes-indore-cover.jpg"
+    },
+    {
+      "id": "b-news-masterplan-column",
+      "title": "Like Singapore, Indore Needs a 50-Year Concept Plan and a 15-Year Master Plan",
+      "slug": "indore-50-year-concept-plan-master-plan",
+      "category": "Urban Planning",
+      "author": "Ar. Prakriti Sethi",
+      "excerpt": "A delayed master plan does not stop a city from growing; it lets it grow without direction. In her Wake-up Call column for DB Star Indore, Ar. Prakriti Sethi argues for planning Indore on two levels, as Singapore does.",
+      "seoTitle": "Indore Needs a 50-Year Concept Plan and 15-Year Master Plan | ArchiDesignSolutions",
+      "seoDescription": "Ar. Prakriti Sethi's Dainik Bhaskar DB Star column, in English: what Indore can learn from Singapore's two-level planning, and why a delayed master plan costs the city its direction.",
+      "seoKeywords": "Indore master plan, Indore master plan delay, Singapore concept plan, URA Singapore, 50 year concept plan, Nagar Tatha Gram Nivesh Adhiniyam 1973, town planning Madhya Pradesh, Prakriti Sethi, DB Star Indore, Dainik Bhaskar",
+      "createdAt": "2025-10-12T10:00:00Z",
+      "status": "published",
+      "updatedAt": "2025-10-12T10:00:00Z",
+      "content": "*This article first appeared in Hindi as my \"Wake-up Call\" column in Dainik Bhaskar's DB Star Indore on 12 October 2025, under the headline \"सिंगापुर की तरह इंदौर में 50 साल का कॉन्सेप्ट प्लान व 15 साल का मास्टर प्लान बनाने की जरूरत\". It is rendered here in English for readers of our journal.*\n\n**A delay in the master plan means playing with the city's future. Revise it every five years.**\n\n![The column as published in Dainik Bhaskar, DB Star Indore, 12 October 2025](/media/news/indore-50-year-concept-plan-master-plan-1.jpg =1400x712)\n\nA city's master plan lays the foundation not only of its present but of its future. Prepared with a view of twenty to twenty-five years, it is the document that decides in which direction the city will grow, what kind of settlement will form there, and how water, land, roads, markets, transport and green zones will be kept in balance.\n\nWhen a plan is made with future needs in mind, it is easier to implement and development stays orderly. But when the master plan is not made on time, or is delayed, the consequences are serious. Their effect is felt not only on paper but on both the speed and the quality of the city.\n\n## What Indore can learn from Singapore\n\nIndore needs to learn from a country like Singapore. There, the Urban Redevelopment Authority (URA) plans on two levels.\n\n- **The Concept Plan** is a long-term document that thinks fifty years ahead.\n- **The Master Plan** is prepared for ten to fifteen years, and it is revised every five years.\n\nWhat stands out is that every agency works on a shared GIS platform, and decisions are data-driven and based on technology. Public consultation is essential there, but decisions are taken with speed and efficiency.\n\n## How a master plan is made in Madhya Pradesh\n\nEvery state in India has its own Town and Country Planning Act. In Madhya Pradesh, this responsibility comes under the **Nagar Tatha Gram Nivesh Adhiniyam, 1973**. Under it, the development authority or the department concerned prepares the master plan, through several stages:\n\n1. Survey\n2. Data collection\n3. Drafting\n4. Notification\n5. Public hearing\n6. Implementation\n7. Revision\n\nDelays in these stages are common, and it is this delay that holds back future development. Indore needs this way of thinking today. If we do not wake up now, tomorrow the city will lack not only development but direction. A delay in the master plan is not just a file that has stopped moving. It slows the movement of the whole city.\n\n![The column, left half](/media/news/indore-50-year-concept-plan-master-plan-2.jpg =1400x1382)\n\n## Cities are not static\n\nToday Indore is waiting for its new master plan. The city is in the process of finding a new direction and a new form, but this is a very sensitive stage, because every day of delay is pushing the city towards unplanned development. This is the point at which disorder is born.\n\nIt is important to understand that cities are not static units. They are living things that change every day, spread, and create new needs. A growing population, environmental pressure, social change and political interference together put new challenges in front of cities every day.\n\n## The real danger of delay\n\nThe biggest danger of a delayed master plan is that the city's growth does not stop. It simply happens without any planned direction.\n\nThe result is that the city spreads haphazardly. Disorderly colonies come up. Traffic jams, encroachment on water sources, disorderly sewerage, power lines and broken amenities all become the face of unorganised development. Putting already developed areas back in order is far more difficult and expensive, whereas if the plan is made in time, development in new greenfield areas is easy.\n\n> A master plan that is not made on time does not affect only paper. It affects both the speed and the quality of the city.\n\n![The column, right half](/media/news/indore-50-year-concept-plan-master-plan-3.jpg =1400x1381)\n\n## Not a laboratory of unfinished plans\n\nWe do not want an Indore that becomes a laboratory of unfinished plans.\n\nWhen the whole world is moving towards smart cities and data-driven planning, and technology is reaching its peak, it is our responsibility to make sure that Indore, which has become the country's cleanest city, does not become unplanned and disordered.\n\nThe question is whether we want to push Indore into a darkness without planning, or make it an example that lights the way to the future.\n\n---\n\n*Ar. Prakriti Sethi is an architect and town planner, Co-Founder of ArchiDesign Solutions, and Secretary of the Regional Centre of the Institute of Town Planners, India. Translation from the Hindi is ours.*",
+      "image": "/media/news/indore-50-year-concept-plan-master-plan-cover.jpg"
+    },
+    {
+      "id": "b-news-heart-health",
+      "title": "Cities and Heart Health: Why a Town Planner Belongs in the Conversation",
+      "slug": "cities-and-heart-health-town-planning",
+      "category": "Urban Planning",
+      "author": "Ar. Prakriti Sethi",
+      "excerpt": "Ar. Prakriti Sethi spoke at \"Cities and Heart Health\", a World Heart Month 2026 session on 30 September 2026 with global speaker Ram Khandelwal, Founder of Heart Health India Foundation. Here is why the two subjects belong together.",
+      "seoTitle": "Cities and Heart Health: World Heart Month 2026 Session | ArchiDesignSolutions",
+      "seoDescription": "Ar. Prakriti Sethi spoke at Cities and Heart Health, a World Heart Month 2026 session with Ram Khandelwal of Heart Health India Foundation. How town planning shapes everyday movement and health.",
+      "seoKeywords": "cities and heart health, World Heart Month 2026, Heart Health India Foundation, Ram Khandelwal, healthy cities, town planning and health, walkable streets Indore, Prakriti Sethi, ArchiDesign Solutions",
+      "createdAt": "2026-09-30T10:00:00Z",
+      "status": "published",
+      "updatedAt": "2026-09-30T10:00:00Z",
+      "content": "On 30 September 2026, our Co-Founder **Ar. Prakriti Sethi**, architect and town planner, spoke at **\"Cities and Heart Health\"**, a session held as part of World Heart Month 2026. The session's global speaker was **Ram Khandelwal, Founder of Heart Health India Foundation**, who was felicitated at the session.\n\nThe session's own line summed up why it brought health and planning into one room: *healthier people, stronger cities, brighter tomorrows.*\n\n![Ar. Prakriti Sethi speaks at the Cities and Heart Health session, 30 September 2026](/media/news/cities-and-heart-health-town-planning-1.jpg =1400x1055)\n\n![Global speaker Ram Khandelwal, Founder of Heart Health India Foundation, is felicitated at the session](/media/news/cities-and-heart-health-town-planning-2.jpg =1400x933)\n\nWe are not going to summarise the session here. What follows is our own view, as a practice that plans colonies and townships, of why heart health is a planning question too.\n\n## Health is decided outside the clinic\n\nMost of what keeps a heart healthy happens long before anyone sees a doctor: how much people walk, how they get to work and school, whether there is somewhere pleasant to be outdoors, how much time they lose sitting in traffic, and the air they breathe while they do it.\n\nEvery one of those is shaped by decisions taken on a planning drawing, often years before the people affected move in. A town planner does not prescribe exercise. But a town planner does decide whether walking to the market is easy or unpleasant, and that decision is repeated by thousands of people every day.\n\n## Four things a plan decides\n\n**Distance.** When homes, schools, shops and workplaces are laid out within reach of each other, a short walk or cycle ride becomes the obvious choice. When they are separated by long distances, almost every trip becomes a vehicle trip.\n\n**Streets.** A street with continuous, level footpaths, shade and safe crossings invites people to walk. A street designed only to move vehicles quickly tells them not to.\n\n**Open space.** Parks and playgrounds need to be close enough to use every day, not just on weekends. Their place in a colony layout is fixed early, and once the plots around them are sold, open space is very hard to add back.\n\n**Congestion.** Time spent in traffic is time not spent moving, and it brings noise and poorer air to everyone who lives along the road. Roads that are planned and built on time spread traffic across a network, instead of loading it onto a single corridor.\n\n## Why this belongs in the master plan\n\nNone of this is exotic. It is the ordinary content of a master plan and a colony layout: land use, road widths, footpaths, the size and position of open spaces. The difference is in asking, at each of those decisions, what it will mean for how people move every day.\n\nThat is the link between this session and the rest of Prakriti's work. Her writing on Indore's master plan, and on what a delayed plan costs the city, is at heart about the same thing: whether a city grows in a direction its people can live well in, or simply grows. You can read that argument in [Like Singapore, Indore needs a 50-year concept plan](/blog/indore-50-year-concept-plan-master-plan).\n\n![Speakers and participants at the Cities and Heart Health session](/media/news/cities-and-heart-health-town-planning-3.jpg =1400x933)\n\n## What we ask of our own layouts\n\nWhen we plan a colony or a township, a few questions now sit alongside the usual ones about plot sizes, road widths and services:\n\n- Can a child walk safely from any home to the nearest park, and how long does it take?\n- Does every street have a footpath that is continuous, level and free of parked vehicles?\n- Is there shade along the routes people are most likely to walk?\n- Are daily needs, a grocery shop, a school, a bus stop, within a short walk of most homes?\n- Do the internal roads discourage through traffic, so that streets near homes stay calm?\n\nNone of these questions costs much to answer at the drawing stage. Almost all of them are expensive, and some impossible, to fix once the colony is built and occupied. That is the planner's share of heart health: not treatment, but making the healthy choice the easy one for everybody who lives there, for decades.\n\n## Our thanks\n\nOur thanks to the organisers of the session, to Ram Khandelwal, and to everyone who joined the conversation. Healthier people and stronger cities are, in the end, the same project.",
+      "image": "/media/news/cities-and-heart-health-town-planning-cover.jpg"
     }
   ],
   "testimonials": [
